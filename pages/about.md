@@ -24,6 +24,7 @@ This webpage is designed to deliver curated content in a controlled, streamlined
 
 ### On general look out:
 * _Quarto private repo to public gh pages using github_.
+
 </details>
 
 # All the Pages
