@@ -87,41 +87,15 @@ Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
 | Course Type | Without Practical | With Practical |
 |-------------|-------------------|----------------|
 | Semester end Theory(100) | 60(weighted)| 50(weighted)|
-| Continuous evaluation or sessional marks= | 20 | 10 |
-|_Attendance(5) Above 95%, 85%-94%, 75%-84%_ | _5/4/3_ | _5/4/3_ |
-|_+Surprise Test/Quiz_ | _10_ | _5_ |
-|_+Assignment/Presentation_ | _5_ | _nil_ |
+| Continuous evaluation or sessional marks = | 20 | 10 |
+|_Attendance(5) Above 95%, 85%-94%, 75%-84%_ | _=(5/4/3_ | _=(5/4/3_ |
+|_+Surprise Test/Quiz_ | _+10_ | _+5_ |
+|_+Assignment/Presentation_ | _+5)_ | _+nil)_ |
 | Mid Semester Theory mark | 20 | 10 |
 | Semester end Practical marks | -- | 20 |
 | Mid Semester Practical marks | -- | 10 |
+| Total Maximum Marks | **100** | **100** |
 
-#### Distribution of Continuous Evaluation or Sessional Marks: 10/20
-
-<table>
-  <thead>
-    <tr>
-      <th>Course type</th>
-      <th>Attendance(5)</th>
-      <th>Surprise Test/ Quiz</th>
-      <th>Assignment / Presentation</th>
-    </tr>  </thead>
-  <tbody>
-    <tr>
-      <td>Without Practical</td>
-      <td rowspan="2">Above 95% 5 
-      <br>85% -- 94%  4  
-      <br>75% -- 84%  3 
-      </td>
-      <td>10</td>
-      <td>05</td>
-</tr>
-    <tr>
-      <td>With Practical</td>
-      <td>05</td>
-      <td>nil</td>
-</tr>
-  </tbody>
-</table>
 
 ### Physics Papers
 Model Curriculum for Three/Four Year Degree Course (With Multiple Entry /Exit Option) Based 
