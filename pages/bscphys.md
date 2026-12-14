@@ -28,7 +28,7 @@ tags: [Page, phy, utkal]
 
 {% endcomment %}
 ---
-<details><summary><h3><svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
+<details name="sem"><summary><h3><svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="gradient1">
       <stop offset="0%" stop-color="#ffffff" />
@@ -64,6 +64,19 @@ The implementation of NEP 2020 introduced a significant paradigm shift in Educat
 Utkal University offers for its affiliated Colleges, **Single Major (Honours) Two Minor Scheme** in lieu of the earler existing **Honours** curriculum. Effective from the **2024–25** academic session, Utkal University has implemented the <b>National Education Policy (NEP) 2020</b> for all undergraduate degree courses. Under the new structure, every paper culminates in a final examination worth a total of **100 marks**. This final exam weightage is 50% for subjects with a practical component and 60% for purely non-practical (theory) subjects, to the gradesheet. Previously known  <b>Honours Core Papers</b> are now officially referred to as <b>Major Papers</b>. Despite changes in examination question patterns and paper redistribution, the core syllabus content of relevant subjects remains consistent with the corresponding new major papers. 
 
 Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its affiliated colleges in place of the Honours stream. The **Physics Single Major two Minors (Chemistry & Math)** will have the following Paper structure as per the regulations of OSHEC.
+
+|Semester: | I  | II | III | IV  | V  | VI |
+|----------|----|----|-----|-----|----|----|
+|Major-I-Paper-| 1 & 2 | 3 & 4 | 5, 6, & 7 | 8, 9, & 10 | 11, 12, & 13 | 14 & 15 |
+|Minor-I-Paper-| 1     | ---   | 2         | ----       | 3            | ---     |
+|Minor-II-Paper-| ---  | 1     | ---       | 2          | ---          | 3       |
+|Multi Disciplinary | MDC1 | MDC2 | MDC3 | -- | -- | -- |
+|AEC | 1 (ODIA) | 2 (ENGLISH) |  |  |  |  |
+|SEC | --       | 1           | -- | -- | 2  | 3  |
+|VAC | 1 (ES & DM) | -- | 2 | -- | 3 | 4 |
+|CES | --- | --- | --- | Paper 1 | --- | --- |
+
+
 
  <table>
   <thead>
