@@ -12,6 +12,51 @@ tags: [Page, phy, utkal]
 
 # Physics Honours in Colleges Utkal University 
 
+{% assign groupnames = site.bscphys | group_by: 'group' %}
+{% for group in groupnames %}
+
+{% comment %}
+---
+<div class="dropdown">
+  <button class="dropbtn">{{ group.name | capitalize }}</button>
+  <div class="dropdown-content">
+    {% for class in group.items %}
+    <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
+    {% endfor %}
+  </div>
+</div>
+
+{% endcomment %}
+---
+<details><summary><h3><svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="mask4">
+      <rect x="0" y="0" width="250" height="60" fill="url(#gradient1)" />
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="250" height="60" fill="red" mask=" url(#mask4)"/>
+  <text fill="#ffffff" font-size="30" font-family="Optima" x="10" y="30">{{ group.name | capitalize }}</text>
+</svg></h3></summary>
+
+<ol class="fa-ul">
+{% for class in group.items %}
+<li><span class="fa-li"><i class="fa-solid fa-book"></i></span>
+<a href="{{ class.url | relative_url }}">{{ class.title }}</a> 
+  {% if class.subtitle %} - {{ class.subtitle }} {% endif %} 
+</li>
+{% endfor %}
+</ol>
+</details>
+
+
+{% endfor %}
+
+
+
 ## National Education Policy(NEP) 2020
 
 The implementation of NEP 2020 introduced a significant paradigm shift in Education sector, most notably through the establishment of the **Four-Year Undergraduate Programme (FYUP)**. Key features of the new system include **flexible multiple entry and exit points**, an updated credit architecture, and a strong emphasis on interdisciplinary studies and vocational skills, moving away from the previous prescriptive model.
@@ -191,49 +236,6 @@ Government of Odisha provides the following subjects:
 	* Core XXIII-  Laboratory: Optics and Modern Physics Lab
       
 
-
-{% assign groupnames = site.bscphys | group_by: 'group' %}
-{% for group in groupnames %}
-
-{% comment %}
----
-<div class="dropdown">
-  <button class="dropbtn">{{ group.name | capitalize }}</button>
-  <div class="dropdown-content">
-    {% for class in group.items %}
-    <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
-    {% endfor %}
-  </div>
-</div>
-
-{% endcomment %}
----
-<details><summary><h3><svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="gradient1">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#000000" />
-    </linearGradient>
-    <mask id="mask4">
-      <rect x="0" y="0" width="250" height="60" fill="url(#gradient1)" />
-    </mask>
-  </defs>
-  <rect x="0" y="0" width="250" height="60" fill="red" mask=" url(#mask4)"/>
-  <text fill="#ffffff" font-size="30" font-family="Optima" x="10" y="30">{{ group.name | capitalize }}</text>
-</svg></h3></summary>
-
-<ol class="fa-ul">
-{% for class in group.items %}
-<li><span class="fa-li"><i class="fa-solid fa-book"></i></span>
-<a href="{{ class.url | relative_url }}">{{ class.title }}</a> 
-  {% if class.subtitle %} - {{ class.subtitle }} {% endif %} 
-</li>
-{% endfor %}
-</ol>
-</details>
-
-
-{% endfor %}
 
 --------
 
