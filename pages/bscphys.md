@@ -77,90 +77,6 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 |CES | --- | --- | --- | Paper 1 | --- | --- |
 
 
-
- <table>
-  <thead>
-    <tr>
-      <th>Semester: </th> <th>I</th> <th>II</th>
-      <th>III</th> <th>IV</th> <th>V</th> <th>VI</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Major-1-Paper- </td>
-      <td>1 & 2 </td>
-      <td>3 & 4 </td>
-      <td>5, 6 & 7 </td>
-      <td>8, 9 & 10 </td>
-      <td>11, 12 & 13 </td>
-      <td>14 & 15 </td>
-    </tr>
-     <tr>
-      <td>Minor-1-Paper-</td>
-      <td>1</td>
-      <td>-- </td>
-      <td>2</td>
-      <td>-- </td>
-      <td>3</td>
-      <td>-- </td>
-    </tr>
-      <tr>
-      <td>Minor-2-Paper-</td>
-      <td>-- </td>
-      <td>1</td>
-      <td>-- </td>
-      <td>2</td>
-      <td>-- </td>
-      <td>3</td>
-    </tr>
-     <tr>
-      <td>Multi Disciplinary</td>
-      <td>MDC 1</td>
-      <td>MDC 2</td>
-      <td>MDC 3</td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-    </tr> 
-      <tr>
-      <td>AEC</td>
-      <td>1 Odia</td>
-      <td>2 English </td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-    </tr>
-     <tr>
-      <td>SEC</td>
-      <td>--</td>
-      <td>1</td>
-      <td>--</td>
-      <td>--</td>
-      <td>2</td>
-      <td>3</td>
-    </tr>     
-    <tr>
-      <td>VAC</td>
-      <td>1 ES&DM</td>
-      <td>--</td>
-      <td>2</td>
-      <td>--</td>
-      <td>3</td>
-      <td>4</td>
-    </tr>     
-    <tr>
-      <td>CES</td>
-      <td>-- </td>
-      <td>-- </td>
-      <td>-- </td>
-      <td>Paper 1</td>
-      <td>-- </td>
-      <td>-- </td>
-    </tr>
-  </tbody>
-</table>
-
 Community Engagement & Service(CES)/ Fieldwork/ Internship.<br>
 Papers with 4 credits each: Major(15×4), Minor(6×4), AEC(2×4) & CES(1×4) = 96.<br>
 Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
@@ -171,7 +87,10 @@ Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
 | Course Type | Without Practical | With Practical |
 |-------------|-------------------|----------------|
 | Semester end Theory(100) | 60(weighted)| 50(weighted)|
-| Continuous evaluation or sessional marks | 20 | 10 |
+| Continuous evaluation or sessional marks= | 20 | 10 |
+|_Attendance(5) Above 95%, 85%-94%, 75%-84%_ | _5/4/3_ | _5/4/3_ |
+|_+Surprise Test/Quiz_ | _10_ | _5_ |
+|_+Assignment/Presentation_ | _5_ | _nil_ |
 | Mid Semester Theory mark | 20 | 10 |
 | Semester end Practical marks | -- | 20 |
 | Mid Semester Practical marks | -- | 10 |
