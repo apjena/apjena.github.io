@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Paper 1"
-sub-title: "Mathematical Physics I Vectors, Differential Equations..."
+subtitle: "Mathematical Physics I Vectors, Differential Equations..."
 feature-img: "assets/img/apjfolio/sem1.jpg"
 img: "assets/img/apjfolio/sem1.jpg"
 date: April, 08 2014
@@ -96,11 +96,11 @@ group: "semester1"
 
 ##### PART-I | Answer the following questions. 1×8 
 1. The second term in binomial expansion of $(1+x)^{-1}$ is _____.
-2. If $|\vec A+\vec B | = | \vec A - \vec B | $, then angle between $\vec A$ and $\vec B$ is ____.
+2. If $\lvert \vec A+\vec B \rvert = \lvert \vec A - \vec B \rvert $, then angle between $\vec A$ and $\vec B$ is ____.
 3. Curl of an irrotational vector field is ______.
 4. Value of $x\delta (x-2)$ is _____.
 5. Given $f(x,y)=xy$, value of $\frac{\partial f}{\partial x}+\frac{\partial f}{\partial y}$ is _____.
-6. If $|\vec A \times \vec B| =\vec A.\vec B$, then angle between $\vec A$ and $\vec B$ is _____.
+6. If $\lvert \vec A \times \vec B\rvert =\vec A.\vec B$, then angle between $\vec A$ and $\vec B$ is _____.
 7. Scalar triple product is expressed as _____.
 8. Laplacian operator in Cartesian co-ordinate system is given by _____.
 
