@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Paper 6"
-feature-img: "assets/img/apjfolio/sem3.jpg"
-img: "assets/img/apjfolio/sem3.jpg"
+feature-img: "assets/img/bscphys/sem3.jpg"
+img: "assets/img/bscphys/sem3.jpg"
 date: April, 08 2014
 tags: [phy, utkal]
 group: "semester3"

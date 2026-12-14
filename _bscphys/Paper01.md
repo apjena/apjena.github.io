@@ -2,8 +2,8 @@
 layout: post
 title: "Paper 1"
 subtitle: "Mathematical Physics I Vectors, Differential Equations..."
-feature-img: "assets/img/apjfolio/sem1.jpg"
-img: "assets/img/apjfolio/sem1.jpg"
+feature-img: "assets/img/bscphys/sem1.jpg"
+img: "assets/img/bscphys/sem1.jpg"
 date: April, 08 2014
 tags: [phy, utkal]
 group: "semester1"

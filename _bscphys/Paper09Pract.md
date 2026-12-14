@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Paper 9 Laboratory"
-img: "assets/img/apjfolio/sem4.jpg"
-feature-img: "assets/img/apjfolio/sem4.jpg"
+img: "assets/img/bscphys/sem4.jpg"
+feature-img: "assets/img/bscphys/sem4.jpg"
 date: September 2014
 tags: [phy, utkal]
 group: "semester4"
