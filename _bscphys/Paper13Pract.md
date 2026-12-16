@@ -29,6 +29,18 @@ LAB: Credit-1
 
 ## Questions 
 
+### 2026 | +3-V-S-NEP-Major-I-P-13-Sc.-Phy-Prac | Full Marks : 20
+Answer any one of the following question. 1x10
+1. Measurement of susceptibility of paramagnetic solution (Quinck's Tube-Method)
+2. To measure the Magnetic susceptibility of Solids.
+3. To measure the Dielectric Constant of a dielectric Materials with frequency.
+4. To determine the Hall coefficient of a semiconductor sample.
+5. To draw the BH curve of Fe using Solenoid and to determine the energy loss from Hysteresis.
+6. To measure the bandgap of a given semiconductor by four- probe method.
+7. Viva Voce.                   5
+8. Record.                       5
+
+
 ### 2025 | +3-V-S-CBCS (MS) - Sc. (H)-Core-12-Phy - Pract. 2025  | Full Marks - 25 
 Answer any one: 
 1. To measure the susceptibility of paramagnetic solution by Quinck' tube method. 
