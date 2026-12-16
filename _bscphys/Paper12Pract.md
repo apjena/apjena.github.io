@@ -58,6 +58,36 @@ resonance frequency.
 * Scilab  (A Free Software to Matlab):  H. Ramchandran,  A . S .    Nair. 2011 S . Chand and Co.
 * Scilab Image Processing: L.M.Surhone. 2010 Betascript Publishing. ISBN:9786133459274
 
+## Questions 
+### 2026 | +3-V-S-NEP-Major-I-P-12-Sc.-Phy-Prac | Full Marks : 20
+
+Use C/C+/Scilab for solving the following problems based on Quantum mechanics like (Use finite difference method, matrix method ODE Solver method in all cases)
+
+1. Solve the S-wave Schrodinger equation for the ground state and the first excited state of the Hydrogen atom 
+$$\frac{d^2y}{dr^2} =A(r) u(r),\, A(r)=\frac{2m}{\hbar^2} \left[ V(r)-E \right] , \, V(r)=- e^2/r$$
+Where, 'm' is the reduced mass of the electron. Obtain the energy eigen values and plot the corresponding wave functions. Remember that the ground state energy of the hydrogen atom m is~ -13.6 ev. Take $e=3.795 \sqrt{ev\AA}$, $\hbar c=1973 ev\AA$  and $m=0.511x 10^6 eV/c^2$.
+
+2. Solve the S-Wave radial Schrodinger equation for an atom: 
+$$\frac{d^2y}{dr^2} =A(r) u(r),\, A(r)=\frac{2m}{\hbar^2} \left[ V(r)-E \right] $$
+Where. 'm' is the reduced mass of the system (Which can be chosen to be the mass of an electron), for the screened coulomb potential: $V(r) =-e^2/r e^{-r/a}$.
+Find the energy (in eV) of the ground state of the atom to an accuracy of the significant digits. Also; plot the corresponding wave function. Take e=3.795 (evÅ), $\hbar c$= 1973(eVÅ) and $m=0.511 x 10^6 eV/c^2$, and $\alpha = $ 3Å, 5Å, 7Ả. The ground state energy is expected to be above -12 eV in all three
+cases.
+
+3. Solve the S-Wave radial Schrodinger equation for a particle of mass m:
+$$\frac{d^2y}{dr^2} =A(r) u(r),\, A(r)=\frac{2m}{\hbar^2} \left[ V(r)-E \right] $$
+For the anharmonic Oscilator potential: $V(r)=\frac{kr^2}{2}+\frac{br^3}{3}$.
+Find the ground stater energy (in MeV) of the particle on accuracy of three significant digits. Also, plot the corresponding wave function. Choose m=940 MeV/$C^2$, k= 100MeV/$fm^2$ , b= (0, 10, 30) MeV/$fm^3$. In these units, c=197.3 MeV fm
+[The ground state energy is expected to lie between 90 and 110 MeV for all three cases].
+
+4. Solve the S-Wave radial Schrodinger equation for the vibrations of hydrogen molecule:
+$$\frac{d^2y}{dr^2} =A(r) u(r),\, A(r)=\frac{2m}{\hbar^2} \left[ V(r)-E \right] $$
+Where, 'm' is the reduced mass of the two-atom system for the Morse potential $$V(r)=D(e^{-2\alpha r} - e{-\alpha r}),$$ Where  $r=r-r_0$.
+
+Find the lowest vibrational energy (in MeV) of the molecule to an accuracy of three significant digits. Also plot the corresponding wave functions for the choices given below:
+$m=940\times 10^6 ev/c^2,\,  D=0.755501ev,\, \alpha = 1.44,\,  r_0 = 0. 131349 Å$
+
+$m=940\times 10^6 ev/c^2,\, D=0.755501 ev, \, \alpha =1.44,\,  r_0 = 0.131349 Å$
+
 ### 2025 | +3-V-S-CBCS (MS) - Sc. (H)-Core-11- Phy - Pract.  | Full Marks-25
 
 Answer any one: 
