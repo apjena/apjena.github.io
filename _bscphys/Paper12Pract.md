@@ -14,8 +14,8 @@ LAB: Credit-1
 ## Syllabus 
 Use C/C++/Scilab for solving the following problems based on Quantum mechanics like (Use finite difference method, matrix method, ODE Solver method in all cases)
 
-1. Solve the s-wave Schrodinger equation for the ground state and the first excited state of the Hydrogen atom: $$\frac{d^{2}y}{dr^{2}}A(r)u(r), A(r)=\frac{2m}{\hbar^{2}}[V(r)-E]$ and $V(r)=-e^{2}/r$$
-Where, ‘m ’ is the reduced mass of the electron. Obtain the energy eigenvalues and  plot the corresponding wave functions. Remember that the ground state energy of the hydrogen atom is $~ -13.6$ev. Take e= 3.795$\sqrt{eV\AA}$  , $\hbar c = 1973 (eV\AA)$ and m=0.511 ×  $10^6 \, eV/c^2$ .
+1. Solve the s-wave Schrodinger equation for the ground state and the first excited state of the Hydrogen atom: $$\frac{d^2y}{dr^2}A(r)u(r), A(r)=\frac{2m}{\hbar^2}\left[V(r)-E\right] \text{ and } V(r)=-e^2/r$$
+Where, ‘m ’ is the reduced mass of the electron. Obtain the energy eigenvalues and  plot the corresponding wave functions. Remember that the ground state energy of the hydrogen atom is $~ -13.6$ eV. Take e = 3.795$\sqrt{eV\AA}$  , $\hbar c = 1973 (eV\AA)$ and $m=0.511 \times 10^6 \, eV/c^2$ .
 
 2. Solve the S-Wave radial Schrodinger equation for an atom:
 $\frac{d^{2} y}{dr^{2}}A(r)u(r)$,$A(r)=\frac{2m}{\hbar^{2}}[V(r)-E]$ where 'm' is the reduced mass of the system and $V(r)=\frac{e^{2}}{r}.e^{-r/a}$ 
