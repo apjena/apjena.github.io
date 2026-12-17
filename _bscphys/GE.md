@@ -74,8 +74,8 @@ Properties of the nucleus Charge, Size, Spin, Magnetic Moment, Mass, Mass defect
 6. An electron and a proton have the same de Broglie wavelength Prove that the energy of the electron is greater.
 7. To what accuracy the mass of the meson with life-time of $10^{-23}$ s can be determined ?
 8. Complete the following decays : <br>
-(i) $._{14}^{27} Si_{13}\rightarrow _{13}^{27} \mathrm{Al}_{14}+\text{_______.}$ <br>
-(ii) $$_{42}^{93} \mathrm{Mo}_{51}+e^{-}\rightarrow _{41}^{93} \mathrm{Nb}_{52}+\text{_____.}$$
+(i) $_{14}^{27}Si_{13}\rightarrow _{13}^{27} \mathrm{Al}_{14}+\text{_______.}$ <br>
+(ii) $_{42}^{93}\mathrm{Mo}_{51}+e^{-}\rightarrow _{41}^{93}\mathrm{Nb}_{52}+\text{_____.}$$
 
 9. Half-life of a particle at rest is 20 nano-seconds. What will be the half-life if its speed is 0.9c ?
 10. How fast does a rocket ship have to go for its length to be contracted to 99% of its rest length ?
@@ -93,6 +93,61 @@ b. Through that potential differential must be accelerated to achieve that speed
 
 7. A cyclotron with Dee's of diameter 1.8 m has a magnetic field of 0.8 tesla. Calculate the energy to which the doubly ionised helium ion $\mathrm{He}^{++}$can be acelerated. Also calculate the number of revolutions the particle makes in attaining this energy. Mass of $\mathrm{He}^{++}=6.68 \times 10^{-27} \mathrm{~kg}$. <br>**OR**<br>A particle of rest mass $m_{0}$ moving with a speed of 0.8 c makes a completely in elastic collision with a particle of rest mass $3 \mathrm{~m}_{0}$ that is initially at rest. What is the rest mass of the resulting single body ?
 
+---
+### 2024 | +3-IV-S-CBCS(MS)-Sc(H)-GE-II-Phy | Full Marks: 60
+##### PART-I | Answer all Questions | 1x8 
+(a) The phenomenon of bending of light at corner of an obstacle is known as ______. <br>
+(b) In Young's double slit experiment if wave length of light increases then fringe width increases. (Write true or false) <br>
+(c) Hydrogen bomb is based on the principle of ______.<br>
+(d) For photoelectric effect ______ light is most suitable. <br>
+(e) Balmer series of hydrogen spectrum lies in infrared region. (Correct the sentence) <br>
+(f) The apparent length of a meter rod moving with a velocity equal to velocity of light is ______.<br>
+(g) It is impossible to measure position and ______ of a particle simultaneously. <br>
+(h) Nuclear fission is possible at room temperature. (Write true or false).<br>
+
+##### PART-II | Answer any eight questions.| 1.5x8
+(a) What is threshold frequency ? <br>
+(b) State Heisenberg's uncertainty principle. <br>
+(c) State Bohr's correspondence principle. <br>
+(d) If mean life of a radioactive substance is 30 days, then what will be its half life ? <br>
+(e) State Malus law. <br>
+(f) What is monochromatic abrration ? <br>
+(g) Define mass defect. <br>
+(h) State the consequences of Michelson-Morley experiment. <br>
+(i) Define nuclear fusion. <br>
+(j) Define coherent sources.<br>
+
+##### PART-II | Answer any eight questions. | 2x8
+(a) A monochromatic light of wavelength 4000 $\AA$ is used in Young's double slit experiment to produce an interference pattern. If the two slits are separated by 1 mm and the screen is at a distance of 0.5 m, find the fringe width. <br>
+(b) State laws of photoelectric effect. <br>
+(c) Why nuclear fusion is more dangerous than nuclear fission ? <br>
+(d) Write the properties of nuclear forces. <br>
+(e) Distinguish between Fresnel and Fraunhofer diffraction.<br>
+(f) State postulates of special theory of relativity. <br>
+(g) Explain Brewster's law. <br>
+(i. How primary rainbow is formed ? <br>
+(j) Show that $\psi^*(x, t). \psi(x, t)$ is always real. <br>
+(k) What is time dilation ?<br>
+
+##### PART-IV | Answer all questions. | 6x4
+(4) What is chromatic aberration ? Derive the expression for it and also find the condition for achromatism.
+<br>**OR**<br>
+With neat ray diagram explain the phenomenon of interference using Newton's ring apparatus.
+
+(5) What is Compton Effect ? With necessary theory, derive the expression for Compton Shift and Compton wavelength.
+<br>**OR**<br>
+Describe Frank-Hertz experiment for the verification of the presence of discrete energy states in atoms. 
+
+(6) Derive time dependent Schrodinger wave equation in three dimensions.
+<br>**OR**<br>
+Using Schrodinger equation, find the energy eigen values for a particle in one dimensional box. 
+
+(7) Derive the Lorentz transformation equations.
+<br>**OR**<br>
+Electrons are accelerated to 30 Gev in the linear Accelerator. Calculate the difference (in m/s) between the electrons speed and speed of light.
+
+
+---
 
 ## 2023 | +3-II-S-CBCS(MS)-Sc(H)-GE-P1-Phy-R&B | Full Marks : 60
 
