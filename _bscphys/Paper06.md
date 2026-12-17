@@ -52,10 +52,10 @@ group: "semester3"
 
 ##### PART-I | Answer all the questions | 1x8 
 * Write down the value of $\frac{1+i}{1-i}$.
-* If $f(z)=z^*$, the value of $f^*(z)-f(z)$ in plane polar coordinates is _____.
+* If $f(z)=z^\ast$, the value of $f^\ast(z)-f(z)$ in plane polar coordinates is _____.
 * A function is analytic at each point in the finite complex plane is _____ function.
 * The function $f(z) = \sin \frac{1}{z-z_0}$ has ____ singularity at $z=z_0$.
-* If $f(x)=f^*(x)$, $F^*(k)=$ ______.
+* If $f(x)=f^\ast(x)$, $F^\ast(k)=$ ______.
 * Write down Fourier Transform in 3-Dimensions.
 * Laplace Transform of 1 is _____.
 * The inverse Laplace transform of $1/(s-k)$ is _____.
@@ -97,6 +97,63 @@ b. State and prove convolution theorem of Fourier Transform.
 
 ---
 
+### 2024 | +3-IV-S-CBCS(MS)-Sc(H)-Core-VIII-Phy | Full Marks : 60
+
+##### PART-I | Answer all Questions | 1x8 
+(a) If n is positive integer then the value of $i^{2n+1}$ is ______. <br>
+(b) the function log z is analytic except at ______. <br>
+(c) $\int_c z dz =$ ______.<br>
+(d) Fourier transforms of $e^{x^2/2}$ simply repeats itself. (Write true or false) <br>
+(e) The value of L{$e^{at}$} = ______. <br>
+(f) If fourier transform of f(t) is F(w), then fourier transform of f(at) = _____. <br>
+(g) Inverse Laplace transform of $1/(s-a)$= ______.<br>
+(h) If F(w) is the fourier transform of f(t), then fourier transform of f(t+a) = ______.<br>
+
+##### PART-II | Answer any eight questions. | 1.5x8
+(a) Find the value of $(1+ i)^{1/4}$.<br>
+(b) Find the zeros of sin z.<br>
+(c) State Cauchy's residue theorem. <br>
+(d) Find the Taylor series expansion of $f(z)= e^z$. <br>
+(e) Find Fourier sine transform of 1/x. <br>
+(f) State shifting property of Fourier transforms <br>
+(g) State linearity property of Laplace transforms. <br>
+(h) Prove that f*g = g*f. <br>
+(i) Define singular point of a complex function. <br>
+(j) Define Laplace transform of f(t).<br>
+
+##### PART-III | Answer any eight questions. | 2x8
+(a. Show that $\vert z \vert^2$ is no where analytic except at origin. <br>
+(b. Show that $e^{-x} (x \cos y + y \sin y)$ is harmonic and find harmonic conjugate to obtain f(z).<br>
+(c. Find the residue of the function $f(z) = \frac{z}{(z+1)(z-3)}$ at singularities.<br>
+(d. Evaluate $\int_0^{2\pi}\frac{d\theta}{5+4\sin \theta}$ by the method of residues. <br>
+(e. Find the fourier transform of derivative of f(t). <br>
+(f. Find the Laplace transform of $\frac{\sin 4t}{t}$.<br>
+(g. What is the fourier transform of Dirac delta function? <br>
+(h. State and prove the change of scale property of Fourier transform. <br>
+(i. Find the inverse Laplace transform of $\frac{4}{s^2 +16}$ <br>
+(j. Find the complex conjugate of Fourier transform.<br>
+
+##### PART-IV | Answer all questions | 6x4
+(4. Evaluate $\int_c \frac{e^z}{(z-1)(z-4)}dz$ where C is the circle $\vert z\vert =2$ by
+using Cauchy's Integral formula.
+<br>**OR**<br>
+Firid the values of $c_1$ and $c_2$ such that the function $f(z)=x^2+c_1y^2-2xy+i(c_2x^2-y^2+2xy)$ is analytic. Also find f'(z).
+
+(5. Find the Laurent series expansion of $f(z)= \frac{z}{(z-1)(z-2)}$ valid for $\vert z-1\vert \gt 1$. 
+<br>**OR**<br>
+Find the Fourier sine and cosine transform of derivative of f(t). 
+
+(6. State and prove convolution theorem of Fourier transform. 
+<br>**OR**<br>
+Using Fourier transforms find the solution of one dimensional wave equation.
+
+(7. Using Laplace's transform, find the solution to the equation of motion of a simple harmonic oscillator.
+<br>**OR**<br>
+Find the Laplace's transform of (i) Unit step function and (ii) Dirac delta function.
+
+
+---
+
 ### 2023 | +3-IV-S-CBCS(MS)-Sc(H)-Core-VIII-Phy-R&B | Full Marks : 60 
 
 ##### PART-I | Answer the following questions | 1x8 
@@ -114,7 +171,7 @@ b. State and prove convolution theorem of Fourier Transform.
 
 1. Find the argument of $-3i$.
 2. Find the singularity of $f(z) = 1/z$.
-3. Evaluate $\oint_c \tan z dz$ where C:|z|= 1.
+3. Evaluate $\oint_c \tan z dz$ where $C:\vert z\vert = 1$.
 4. Find the fourier Transform of $\delta (x-a)$.
 5. State the Linearty property of Laplace Transform.
 6. Find the modulus of $(1+ \sqrt{3}i)$.
@@ -148,70 +205,3 @@ b. Develop Fourier Transform using Fourier Integral. <br>**OR**<br>Find the Four
 a. $s^{-3/2}$.    <br>b. $\frac{a}{s(s+a)}$.
 
 ---
-# OLD
-### +3-IV-S-CBCS(MS)-Sc(H)-Core-VIII-Phy-R&B
-#### 2025 | Full Mark 60
-
-##### PART-I | Answer all the questions | 1x8 
-* Write down the value of $\frac{1+i}{1-i}$.
-* If $f(z)=z^*$, the value of $f^*(z)-f(z)$ in plane polar coordinates is _____.
-* A function is analytic at each point in the finite complex plane is _____ function.
-* The function $f(z) = \sin \frac{1}{z-z_0}$ has ____ singularity at $z=z_0$.
-* If $f(x)=f^*(x)$, $F^*(k)=$ ______.
-* Write down Fourier Transform in 3-Dimensions.
-* Laplace Transform of 1 is _____.
-* The inverse Laplace transform of $1/(s-k)$ is _____.
-
-##### PART-II | Answer any eight within two to three sentences | 1.5 ×8
-* Find square root of 1. 
-* Write down Cauchy -Riemann conditions. 
-* State De Moivre's theorem. 
-* Write down Cauchy integral formula.
-* Check the analyticity of $f(z)=e^z$.
-* Find the inverse Laplace transform of 1/s.  
-* Prove the linearity property of fourier Transform. 
-* Find the Laplace Transform of unit step function. 
-* Find the Fourier Transform of Dirac $\delta$-function.
-* State the convolution theorem for Fourier Transform.
-
-##### PART-III | Answer any eight of the following in maximum 75 words. | 2× 8
-* Express $-5+5i$ in polar form. 
-* Find the Poles and residues of the function $f(z)= \frac{1}{z^2+1}$. 
-* Find the sine transform of $e^{-ax}$. 
-* Prove the change of scale property of Fourier Transform. 
-* Find the Laplace Transform of $\sin {at}$. 
-* Show the complex conjugation property of Fourier Transform. 
-* Find Laplace Transform of $\delta (x-a)$. 
-* If $1, \omega, \omega^2$ are the cube roots of unity, show that $(1-\omega+\omega^2)(1-\omega-\omega^2)=4$.
-* Find the inverse Laplace transform of $\frac{1}{ (s+ z)^4}$. 
-* Explain derivatives of Fourier Transform. 
-
-##### PART-IV | Answer within 500 words each. | 6×4
-4) State and prove Laurent's expansion theorem. 
-
-###### OR:
-State Cauchy's residue theorem. Apply it to evaluate the integral $$\int_0 ^\infty \frac{dx}{1+x^2}$$.
-
-5) Deduce the Fourier Transform of $Ne^{-ax^2}$, where N and 'a' are real constants.
-
-###### OR:
-a. State and prove shifting theorem of Fourier transform.
-
-b. State and prove convolution theorem of Fourier Transform.
-
-6) Deduce Perseval's relation. How has it been useful in quantum mechanics ?
-
-###### OR:
-Derive an expression for 1-D wave equation using derivatives of Fourier Transform and hence find its solution. 
-
-7) a. State and prove change of scale property of Laplace Transform. 
-
-   b. Using Laplace transform derivatives, find Laplace transform of $\cos kt$.
-
-###### OR:
-Study the Damped harmonic oscillator problem and obtain its solution using Laplace transform derivatives.ts.
-
-###### OR
-Describe Andrew's experiments on carbon dioxide and discuss its results.
-
-¤¤¤¤¤¤
