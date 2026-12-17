@@ -73,8 +73,8 @@ Properties of the nucleus Charge, Size, Spin, Magnetic Moment, Mass, Mass defect
 5. Show that the Compton shift of the scattered radiation varies from 0 to 0.484 $\AA$ if the angle of scattering varies from 0 to $180 \degree $.
 6. An electron and a proton have the same de Broglie wavelength Prove that the energy of the electron is greater.
 7. To what accuracy the mass of the meson with life-time of $10^{-23}$ s can be determined ?$$_{14}^{27} \mathrm{Si}_{13} \rightarrow _{13}^{27} \mathrm{Al}_{14}+$$
-8. Complete the following decays : <br>
-i. $_{14}^{27} \mathrm{Si}_{13} \rightarrow _{13}^{27} \mathrm{Al}_{14}+$ _______. <br>
+8. Complete the following decays : \
+i. $_{14}^{27} \mathrm{Si}_{13} \rightarrow _{13}^{27} \mathrm{Al}_{14}+$ _______. \
 ii. $_{42}^{93}\mathrm{Mo}_{51}+e^{-} \rightarrow _{41}^{93}\mathrm{Nb}_{52}+$ ______.
 
 9. Half-life of a particle at rest is 20 nano-seconds. What will be the half-life if its speed is 0.9c ?
