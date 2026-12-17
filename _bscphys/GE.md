@@ -48,7 +48,7 @@ Properties of the nucleus Charge, Size, Spin, Magnetic Moment, Mass, Mass defect
 2. The intensity of principal maximum in the spectrum of grating having N slits is proportional to _____.
 3. In Fresnel's biprism the central fringe is ______.
 4. Rayleigh-Jeans law is correct only in the _____ wavelength region.
-5. The Compton shift ($\Delta \lambda $) is equal to Compton wavelength ($\lambda _0$) when $\theta$ = _____.
+5. The Compton shift ($\Delta \lambda $) is equal to Compton wavelength ($\lambda_0$) when $\theta=$ ______.
 6. The magnetic moment associated with the first Bohr orbit is _____.
 7. If $\hat{A}=d^2/dx^2$ and $\psi (x) = a e^{-2x}$ then the eigen value of $\psi (x)$ is ______.
 8. If a wave packet is described by $\phi (x) = Ae^{-x^2/(2\sigma^2)}$ , then the momentum uncertainity is proportional to _____.
@@ -74,8 +74,8 @@ Properties of the nucleus Charge, Size, Spin, Magnetic Moment, Mass, Mass defect
 6. An electron and a proton have the same de Broglie wavelength Prove that the energy of the electron is greater.
 7. To what accuracy the mass of the meson with life-time of $10^{-23}$ s can be determined ?
 8. Complete the following decays : <br>
-(i) $_{14}^{27}Si_{13}\rightarrow _{13}^{27} \mathrm{Al}_{14}+\text{_______.}$ <br>
-(ii) $_{42}^{93}\mathrm{Mo}_{51}+e^{-}\rightarrow _{41}^{93}\mathrm{Nb}_{52}+\text{_____.}$$
+(i) $_{14}^{27}Si_{13}$ $\rightarrow$ $_{13}^{27} \mathrm{Al}_{14}+\text{_______.}$ <br>
+(ii) $_{42}^{93}\mathrm{Mo}_{51}+e^{-}$$\rightarrow _{41}^{93}\mathrm{Nb}_{52}+\text{_____.}$
 
 9. Half-life of a particle at rest is 20 nano-seconds. What will be the half-life if its speed is 0.9c ?
 10. How fast does a rocket ship have to go for its length to be contracted to 99% of its rest length ?
