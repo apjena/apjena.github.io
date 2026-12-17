@@ -96,3 +96,54 @@ Magnetic Susceptibility and permeability, Relation between **B**, **H**, **M**, 
 7. Define polarization. Derive an expression for electric field inside a dielectric.
 
 8. State and derive Norton's theorem and explain its applications in DC circuits.
+
+### 2024 | +3-I-S-CBCS(MS)-Sc(H)-Core-III-Phy-R&.B | Full Marks: 60  
+##### PART-I | Answer all questions | 1x8 
+(a) The sharpness of Resonance curve is proportional to ______ of the circuit. <br>
+(b) Superposition theorem cannot be applied to ______ network.<br>
+(c) Henry x ampere = ______. <br>
+(d) Displacement current is due to variation of electric field. (YES/NO) <br>
+(e) Divergence of magnetic vector potential is ______.<br>
+(f) Magnetic field outside the infinite solenoid is zero.(TRUE/ FALSE) <br>
+(g) In a free space Poisson's equation is ______.<br>
+(h) The density of field lines is proportional to the ______ of the electric field.<br>
+
+##### PART-II | Answer any eight of the followings within two to three sentences each | (1.5x8) 
+(a) Explain electric field lines with its properties.<br>
+(b) State Uniqueness Theorem.<br>
+(c) The electric field on the surface of a thin spherical shell of radius 0.5 m is 800 N/c. Find the net flux across the shell.<br>
+(d) State Lorentz force Law with its mathematical expression. <br>
+(e) Define Logarithmic decrement of the Ballistic Galvanometer. <br>
+(f) Write relation between electrical susceptibility and dielectric constant. <br>
+(g) State Reciprocity Theorem. <br>
+(h) The magnetic susceptibility of Bismuth is $-2.12\times 10^{-11}$ H/m. Calculate relative permeability. <br>
+(i) State Norton's Theorem. <br>
+(j) Distinguish between an acceptor and a rejector circuit.<br>
+
+##### PART-III | Answer any eight of the followings within 75 words each: | (2x8)
+(a) In a series LCR circuit, L= 20 mH, C= 60 $\mu$F and R = 40$\Omega$. Find resonant frequency.<br> (b) State Kirchhoff's Law for AC circuits. <br>
+(c) Explain Lenz's Law obey's principle of conservation of energy. <br>
+(d) Find relation between relative permeability and magnetic susceptibility. <br>
+(e) Explain the polarization of a dielectric material. <br>
+(f) Ratio of electric field vector (E) to magnetic field vector (H) is which physical quantity and find its dimension. <br>
+(g) The magnetic field at a point near the centre but outside a current-carrying solenoid is zero, Explain, why?<br>
+(h) State Faraday's Laws of Electromagnetic Induction. <br>
+(i) Explain electrical image. <br>
+(i) Find relation between electric field intensity and potential gradient.<br>
+
+#####  PART-IV | Answer all questions within 500 words each: | (6x4) 
+(4) Derive an expression for force and torque acting on an electric dipole placed in an electric field.
+<br>**OR**<br>
+A point charge 'q' is placed at a distance 'd' from an infinite plane conductor held at zero potential. Using the method of images calculate the (i) total induced charge and (ii) work done in removing q' to infinity.
+
+(5) With neat diagram describe the principle, construction, working and necessary theory of a Ballistic Galvanometer.
+<br>**OR**<br>
+State and prove Biot-savart's Law. Then prove that $\vec{\nabla}.\vec{B}=0$ and there is no free existence of isolated magnetic poles.
+
+(6) Define three electric vectors $\vec{E}, \vec{P}$ and $\vec{D}$.  Then find relation between them. Where all the symbols have their usual physical meaning.
+<br>**OR**<br>
+Define self Inductance, Then derive an expression for self Inductance and energy stored in an inductor.
+
+(7) Calculate the impedance and power dissipation of a series LCR circuit ontaining AC source.
+<br>**OR**<br>
+State and prove Maximum power Transfer Theorem for d.c. network. Then show that the efficiency at maximum power transfer is 50%.
