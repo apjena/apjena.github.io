@@ -74,7 +74,7 @@ Radioactive disintegration; Properties of alpha, beta, gamma rays;   law of radi
 2. Explain pair production process.
 3. Explain why a stable system of two neutrons has not been observed.
 4. Write semi-empirical mass formula.
-5. The nuclear radius of $_8 O^{16}$ is $3 \times 10^{-15}$ meters. Find the nuclear radius of $_{26} Fe^{54}$.
+5. The nuclear radius of $$_8O^{16}$$ is $$3 \times 10^{-15}$$ meters. Find the nuclear radius of $$_{26}Fe^{54}$$.
 6. Write the principle of neutron detector.
 7. Why cannot we detect $\beta-$ and $\gamma-$ particles by an ionization chamber?
 8. Write the disadvantages of a linear accelerator.
@@ -157,6 +157,58 @@ b. hrough what potential differential must be accelerated to achieve that speed.
 
 7. In terms of parent and daughter restmass, determine Q-values for $\beta^-$ decay, $\beta^+$ decay and electron capture. <br>**OR**<br>Compute the Q-value for the $^{28}U \, \rightarrow ^{206}Pb$ decay chain and find the rate of energy production per gram of uranium.
 
+---
+### 2024 | +3-IV-S-CBCS(MS)-Sc(H)-Core-IX-Phy | Full Marks: 60
+##### PART-I | Answer all Questions. | 1x8 
+(a) In photoelectric effect, stopping potential is independent of frequency of incident light. (Write true or false) <br>
+(b) The nuclear force is ______ dependent. <br>
+(c) The angular momentum of a revolving electron is ______.<br>
+(d) Hydrogen bomb is based on the principle of ______. <br>
+(e) Davisson - Germer experiment verifies ______ nature of electron. <br>
+(f) Nuclear density is independent of mass number. (Write true or false). <br>
+(g) The reciprocal of radioactive decay constant is known as ______. <br>
+(h) The Lyman series of hydrogen spectrum lies in visible region. (Correct the sentence)<br>
+
+##### PART-II | Answer any eight questions. | 1.5x8
+(a) What is threshold frequency ?<br>
+(b) State Heisenberg's uncertainty principle.<br>
+(c) State Bohr's correspondence principle. <br>
+(d) What is complementarity principle?<br>
+(e) Why nuclear fusion is more dangerous than nuclear fission ?<br>
+(f) What are the limitations of liquid drop model ?<br>
+(g) If mean life of a radioactive substance is 30 days, then what will be its half life?<br>
+(h) Define scattering cross-section. <br>
+(i) What is Q-value of nuclear reaction ? <br>
+(j) What is $\beta$-decay ?<br>
+
+##### PART-III | Answer any eight questions. | 2x8
+(a) What do you mean by dual nature of radiation ? <br>
+(b) State laws of photoelectric effect.<br>
+(c) Find the relation between group velocity and phase velocity.<br>
+(d) What is de Broglie's wavelength associated with an electron accelerated by a potential difference of 400 volt ?<br>
+(e) What is Gaussian wave packet ? <br>
+(f) Explain the characteristics of NZ graph.<br>
+(g) Show that the non existence of an electron inside the nucleus as consequence of uncertainty principle.<br>
+(h) What are the main achievements of shell model ? <br>
+(i) What is Geiger - Nuttal law ? <br>
+(j) Explain Pauli's prediction of neutrino.<br>
+
+##### PART-IV | Answer all questions. | 6x4
+(4) What is Compton Effect ? With necessary theory, derive the expression for Compton Shift and Compton wavelength.
+<br>**OR**<br>
+Describe Frank-Hertz experiment for the verification of the presence of discrete energy states in atoms.
+
+(5) What are matter waves ? Describe with necessary theory, the Davisson - Germer experiment for confirmation of matter wave.
+<br>**OR**<br>
+Estimate the kinetic energy of an electron confined with in a nucleus of size $1.0 \times 10^{-14}$ m by using the uncertainty principle. 
+
+(6) What are the basic assumptions of nuclear shell model ? Discuss the shell structure of nucleus on the basis of magic numbers.
+<br>**OR**<br>
+What is Semi-empirical mass formula ? Explain significance of various terms.
+
+(7) Which isobars of A=76 does the liquid drop model suggest to be the most stable nucleus ?
+<br>**OR**<br>
+The nuclide $^{252}Cf$ undergoes spontaneous fission with a half - life of 2.62 years. Energy released in this process is about 210 MeV. If 100 mg of this isotope is taken in a spaceship, calculate the power produced by this isotope.
 
 ### 2022 | +3-IV-S-CBCS(MS)-SC(H)-Core-IX-Phy | Full Marks : 60 
 
