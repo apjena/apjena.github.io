@@ -117,6 +117,64 @@ To be added.
 
 7) With necessary diagram describe the principle, construction and working of p-channel CNT based Transistor.    <br>**OR**<br>Write short notes on MEMS and NEMS.
 
+---
+### 2024 | +3-VI-S-CBCS(MS)-Sc(H)-DSE-III-Phy-R&B | Full Marks : 80 
+##### PART-I | Answer the following questions. | 1x12
+(a) How many degrees of freedom are there in 2D Nano structure ? \
+(b) Is critical length same for all materials ? \
+(c) Along how many directions the charge carriers of quantum wires are allowed to move ? \
+(d) Name the printing method which uses chemical processes to create an image. \
+(e) Carbon nano tubes are used in ______ transistor. \
+(f) Name a photonic nano device. \
+(g) SEM stands for ______. \
+(h) An optical microscope has resolution upto ______ micrometer. \
+(i) X-Ray diffraction is the ______ technique. \
+(j) A bulk material reduces to nano scale in ______ approach. \
+(k) Which method requires expensive autoclaves ? \
+(l) What is other name of optical Microscope ?
+
+##### PART-II | Answer any eight within two to three sentences | 2x8
+(a) What are single electron devices ? \
+(b) What is CNT based transistor ? \
+(c) Write the objectives of ball milling method. \
+(d) Write the limitation of optical microscope. \
+(e) Write the advantages of SEM. \
+(f) Write the principle of CVD. \
+(g) What is density of states ? \
+(h) Explain forbidden energy gap. \
+(i) What are quantum dots ? \
+(j) What are nano thin films ?
+
+##### PART-III | Answer any eight of the following (in maximum 75 words.) | 3x8
+(a) Explain Exciton. \
+(b) Write the physical significance of time - dependent schrodinger equation in ID. \
+(c) Explain nano dots. \
+(d) The forbidden energy gap of a material is 0.596 ev at 0K. Calculate its band gap at 250 K. \
+(e) Explain CVD. \
+(f) Explain spray Pyrolysis. \
+(g) What is Nanowire LED. \
+(h) What is microform ? Give its uses.
+(i) Explain the principle of AFM. \
+(j) What is quantum confinement ?
+
+##### PART-IV | Answer within 500 words each. | 7x4 
+(4) Explain the Band structure of material at nano scale.
+<br>**OR**<br>
+Explain the quantum confinement of a particle in 3D, trapped in a potential box. 
+
+(5) Explain different types of CVD for nano synthesis.
+<br>**OR**<br>
+What is colloideal synthesis ? Explain it. Also write its advantages and limitations. 
+
+(6) Explain Bragg's diffraction technique for characterisation of nano materials.
+<br>**OR**<br>
+Describe the principle, construction and working of AFM. 
+
+(7) Describe the Micro electromechanical system.
+<br>**OR**<br>
+Explain how carbon nano tubes are used in nano-technology.
+
+---
 ### 2023 | +3-VI-S-CBCS(MS)-Sc(H)-DSE-III-Phy-R&B | Full Marks : 80
 
 ##### PART-I | Answer the following questions : |1x12
