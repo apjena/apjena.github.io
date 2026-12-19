@@ -39,6 +39,7 @@ Properties of the nucleus Charge, Size, Spin, Magnetic Moment, Mass, Mass defect
 9. Concept of Modern Physics Arthur Beiser (Mc-graw Hill) (2009)
 10. University Physics Sears, Zemansky, H.D. Young (Addison Wesely)
 
+---
 ## Questions
 
 ### 2025 | Full Marks 60 | +3-IV-S-CBCS(MS)-Sc(H)-GE-2.2-Phy-R&B
@@ -145,6 +146,58 @@ Using Schrodinger equation, find the energy eigen values for a particle in one d
 <br>**OR**<br>
 Electrons are accelerated to 30 Gev in the linear Accelerator. Calculate the difference (in m/s) between the electrons speed and speed of light.
 
+---
+### 2024 | +3-II-S-CBCS(MS)-Sc(H)-GE-2.1-Phy-R&B | Full Marks:60
+##### PART-I | Answer all the questions | 1x8
+(a) The A.C.component contained in the output of a rectifier is known as ______. \
+(b) If a charge is moving in a magnetic field, is there any work done?(YES/NO) \
+(c) Dimension of coefficient of Thermal conductivity is ______.\
+(d) Entropy remains constant for which thermo dynamical process? \
+(e) Velocity of sound is ______ of pressure of the gas. \
+(f) S.I. unit of coefficient of Elasticity is ______. \
+(g) Write relation between 'g' and 'G'.
+(h) Moment of inertia is a scalar quantity.(TRUE/FALSE) 
+
+##### PART-II | Answer any eight of the following within two to three sentences each: | 1.5x8
+(a) Write relation between JFET parameters. \
+(b) A given transistor has $\alpha = 0.95$. Then find $\beta$.
+(c) Does a current carrying circular coil produce uniform magnetic field? Explain \
+(d) What do you understand by magnetic flux? Write its S.I. unit. \
+(e) Find the efficiency of a heat engine working between ice point and steam point. \
+(f) Write Planck's radiation formula. \
+(g) What is Lissajous figure? \
+(h) Find the phase difference between two S.H.M. are represented by $\chi= a\sin \omega t$ and $\chi = b \cos \omega t$.
+(i) What is light cantilever?
+(j) State the perpendicular axis theorem of Moment of Inertia.
+
+##### PART-II | Answer any eight of the following within 75 words each: 2x8
+(a) Calculate the dynamic resistance of a JFET having amplification factor 80 and trans-conductance 200 $\mu$mho. \
+(b) State and explain Lorentz force Law. \
+(c) Explain the time constant of an RC circuit and find its dimension. \
+(d) Distinguish between P-type and N-type semiconductor. \
+(e) Write Maxwell's Thermodynamic relation. \
+(f) Explain the physical significance of entropy. \
+(g) What do you mean by S.H.M.? Give two examples. \
+(h) A particle executes S.H.M. of period 10 sec and amplitude 5 cm. Calculate the maximum velocity. \
+(i) Soap bubbles are sphericai. Explain? \
+(j) Find relation between gravitational potential and gravitational field intensity. \
+
+##### PART-IV | Answer all the questions within 500 words each: | 6x4
+(4) Define Moment of Inertia. Derive an expression for M.I. of a social sphere rotating about an axis passing through its diameter.
+<br>**OR**<br>
+What is cantilever? Derive an expression for the depression of the loaded end of a cantilever of circular cross section.
+
+(5) Derive an expression for differential equation of damped harmonic motion and find its solution.
+<br>**OR**<br>
+What is Transverse wave? Derive an expression for the velocity of Transverse wave in a stretched string.
+
+(6) What is heat engine? Derive an expression for efficiency of Carnot's engine.
+<br>**OR**<br>
+Derive an expression for Clausius-clapeyron's first Latent heat equation and discuss its significance.
+
+(7) State Biot-savart's law. Derive an expression for the magnetic induction due to a long straight current-carrying conductor.
+<br>**OR**<br>
+With neat circuit diagram describe the working of CE mode transistor with its V~I characteristics
 
 ---
 
