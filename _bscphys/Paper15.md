@@ -87,6 +87,57 @@ Old CBCS Core XIV : Statistical Mechanics
 
 7) Derive Wein's displacement Law and Stefan - Boltzmann's law from Planck's law of black body radiation.       <br>**OR**<br>What do you mean by radiation pressure ? Show that pressure due to diffused radiation is 1/3 rd of total energy density.
 
+### 2024 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60 
+##### PART-I | Answer the following questions. | 1x8
+(a) Enthalpy is known as total heat function. (True/False) \
+(b) Entropy is an ______ quantity. \
+(c) The spin of photon is ______. \
+(d) Planck's radiation law reduces to ______ law for longer wave length. \
+(e) Pauli's exclusion principle applies to ______ statistics. \
+(f) In which statistics the occupation index tends to zero ? \
+(g) ______ state is defined as the specification of the number of particles in each compartment. \
+(h) Negative temperature is explained with the ______ energy levels system. \
+
+##### PART-II | Answer any eight within two to three sentences | 1.5x8
+(a) Explain phase space. \
+(b) What is the most probable macrostates for a system having odd numbers of particles. \
+(c) Find the ratio of emitted radiation from a blackbody at 27 °C and 927 °C. \
+(d) Explain that, "the energy at absolute zero cannot be zero". \
+(e) Five particles are distributed in two phase cells. Find the number of macrostates. \
+(f) What is the difference between micro and macro canonical ensembles ? \
+(g) What is the occupation index in B-E statistics ? \
+(h) Is black body radiation black or white ? Briefly comment on it. \
+(i) What are Fermions ? \
+(j) Explain spin of Bosons. 
+
+##### PART-III | Answer any eight ofthe following (in maximum 75 words.) | 2x8
+(a) Distinguish between Macro and Micro states. \
+(b) Write Ideal gas equation with Thermodynamic function. \
+(c) State Wein's Displacement Law and Wein's Distribution Law. \
+(d) Explain Planck's Law of black body radiation. \
+(e) Distinguish between Photons and Bosons. \
+(f) A black body at 27 C surrounds another black body at -73 °C. Calculate the net rate of heat transferred between them. \
+(g) Explain Ultraviolet catastrophe. \
+(h) Explain Fermi Energy. \
+(i) Find the number of ways of arranging 8 Fermions in 12 phase space cells. \
+(j) Calculate the thermodynamic probability of a system whose entropy at normal temperature and pressure is 35 J/K. (Given K=$1.38 \times 10^{-16}$ ergs/k)
+
+##### PART-IV | Answer within 500 words each. | 6x4
+(4) Define partition function. Derive an expression for classical partition function for canonical ensemble.
+<br>**OR**<br>
+Using maxwell-Boltzmann's energy distribution formula, Derive Maxwell's law of distribution of velocities of molecules of an ideal gas.
+
+(5) State the classical principle of equipartition of energy and derive it using maxwell-Boltzmann Statistics.
+<br>**OR**<br>
+Derive an expression for Thermodynamical functions of a two energy levels system and explain negative temperature.
+
+(6) Using the Postulates of Fermi-Dirac statistics derive an expression for the probability distribution of particles governed by Fermi-Dirac statistics.
+<br>**OR**<br>
+Considering the free electrons in a metal as a three-dimensional Fermi gas derive the expression for the internal energy and heat capacity.
+
+(7) Derive Wein's Displacement Law from Plank's Law of black body radiation.
+<br>**OR**<br>
+State and prove Kirchof's Law of Radiation. Also give its applications.
 
 ### 2023 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60
 
