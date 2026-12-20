@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Paper 7 Laboratory"
+subtitle: "Thermal Physics Lab."
 img: "assets/img/bscphys/sem3.jpg"
 feature-img: "assets/img/bscphys/sem3.jpg"
 date: September 2014
@@ -27,35 +28,18 @@ Laboratory: Credit-1
 * Advanced  level  Physics Practicals,  Michael Nelson  and  Jon M.  Ogborn,  4th Edition, reprinted 1985, Heinemann Educational Publishers
 * A Laboratory Manual of Physics for undergraduate classes, D.P.Khandelwal, 198 5,Vani Pub.
 
-
 ---
 ## Questions
 
 ### 2022 | +3-III-S-CBCS-Sc(H)-Core-VI-Phy-Pract.-R&B | Full Marks:25 
 ##### PART I | Answer any one question: | 15
-1. Determine the Mechanical Equivalent of Heat (J) by callender and Barnes constant flow method.
-2. Determine coefficient of Thermal conductrvity (k) of a bad conductor by Lee and charltons disc method.
-3. Determine the temperature coefficient of Resistance by Platinum Reisstance Thermometer (PRT). 
-4. Determine the specific heat of liquid by the method of cooling.
-5. Determine the specific heat of solid by applying radiation correction.
+a. Determine the Mechanical Equivalent of Heat (J) by callender and Barnes constant flow method.
+b. Determine coefficient of Thermal conductrvity (k) of a bad conductor by Lee and charltons disc method.
+c. Determine the temperature coefficient of Resistance by Platinum Reisstance Thermometer (PRT). 
+d. Determine the specific heat of liquid by the method of cooling.
+e. Determine the specific heat of solid by applying radiation correction.
 
 ##### PART II | Record | 5
-##### PART III | Viva- Voce | 5substractor.
+##### PART III | Viva- Voce | 5
 ---
-# OLD
-### +3-III-S-CBCS-Sc(H)-Core-VI-Phy-Pract.-R&B
-#### 2022 | Full Marks:25 
-###### PART I | Answer any one question: | 15
-* Determine the Mechanical Equivalent of Heat (J) by callender and Barnes constant flow method.
-* Determine coefficient of Thermal conductrvity (k) of a bad conductor by Lee and charltons disc method.
-* Determine the temperature coefficient of Resistance by Platinum Reisstance Thermometer. 
-* Determine the specific heat of liquid by the method of cooling.
-* Determine the specific heat of solid by applying radiation correction.
 
-###### PART II | Record | 5
-
-###### PART III | Viva- Voce | 5substractor.
-* To design a phase shift oscillator of given specificauon using BJT.
-
-###### PART II | Record | 5
-###### PART III | Viva Voce | 5
