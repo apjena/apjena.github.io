@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Paper 14 Laboratory"
+subtitle: "Electromagnetic Theory Lab"
 img: "assets/img/bscphys/sem6.jpg"
 feature-img: "assets/img/bscphys/sem6.jpg"
 date: September 2014
@@ -30,36 +31,36 @@ Edition, reprinted 1985, Heinemann Educational Publishers
 * Electromagnetic Field Theory for Engineers and Physicists, G. Lehner, 2010, Springer
 
 ## Questions 
+### 2026 | +3-VI-S-CBCS(MS)-Sc(H)-Core -XIII-Phy-Pract-R&B | Full Marks: 25 
+##### Answer ALL questions. | Experiment-15, Record-5, Viva-5.
+(_Students have to perform one experiment by Drawing lottery._) 
 
-### 2025 | +3-VI-S-CBCS(MS)-Sc. (H)-Core -13- (Phy.) - (Pract.) | Full Marks -25 
-Answer ALL questions.
-**Experiment - 15, Record - 5, Viva - 5.**
-###### PART I  | Students have to perform one experiment by Drawing lottery. 
-* Verification of Malus law for plane polarised light.
-* Determination of specific rotation of sugar solution.
-* Analysis of elliptically polarised light by Babinet's compensator.
-* Verification of Stefan's law of radiation and determination of Stefan's constant.
-* Determination of Boltzmann constant using V-I characteristics of PN Junction diode.
-* Determination of refractive index of liquid by total internal reflection using Wollastorm's air-film. 
-* Determine polarizing angle for air-glass interface by studying Polarisation by reflection. 
-* Determine the wave length & velocity of ultrasonic waves in a liquid. 
-* Study of dependence of radiation on angle for a simple dipole antenna. 
-* Study of reflection & refraction of microwaves
+1. Verification of Malus law for plane polarised light.
+2. Determination of specific rotation of sugar solution.
+3. Analysis of elliptically polarised light by Babinet's compensator.
+4. Verification of Stefan's law of radiation and determination of Stefan's constant.
+5. Determination of Boltzmann constant using V-I characteristics of PN Junction diode.
+6. Determination of refractive index of liquid by total internal reflection using Wollastorm's air-film. 
+7. Determine polarizing angle for air-glass interface by studying Polarisation by reflection. 
+8. Determine the wave length & velocity of ultrasonic waves in a liquid. 
+9 Study of dependence of radiation on angle for a simple dipole antenna. 
+10. Study of reflection & refraction of microwaves
 
 ---
-# OLD
-### +3-VI-S-CBCS(MS)-Sc. (H)-Core -13- (Phy.) - (Pract.)
-#### 2025 | Full Marks -25 | Answer ALL questions.
-#### Experiment - 15, Record - 5, Viva - 5.
 
-###### PART I  | Students have to perform one experiment by Drawing lottery. 
-* Verification of Malus law for plane polarised light.
-* Determination of specific rotation of sugar solution.
-* Analysis of elliptically polarised light by Babinet's compensator.
-* Verification of Stefan's law of radiation and determination of Stefan's constant.
-* Determination of Boltzmann constant using V-I characteristics of PN Junction diode.
-* Determination of refractive index of liquid by total internal reflection using Wollastorm's air-film. 
-* Determine polarizing angle for air-glass interface by studying Polarisation by reflection. 
-* Determine the wave length & velocity of ultrasonic waves in a liquid. 
-* Study of dependence of radiation on angle for a simple dipole antenna. 
-* Study of reflection & refraction of microwaves
+### 2025 | +3-VI-S-CBCS(MS)-Sc. (H)-Core -13- (Phy.) - (Pract.) | Full Marks -25 
+##### Answer ALL questions. | Experiment-15, Record-5, Viva-5.
+
+(_Students have to perform one experiment by Drawing lottery._) 
+1. Verification of Malus law for plane polarised light.
+2. Determination of specific rotation of sugar solution.
+3. Analysis of elliptically polarised light by Babinet's compensator.
+4. Verification of Stefan's law of radiation and determination of Stefan's constant.
+5. Determination of Boltzmann constant using V-I characteristics of PN Junction diode.
+6. Determination of refractive index of liquid by total internal reflection using Wollastorm's air-film. 
+7. Determine polarizing angle for air-glass interface by studying Polarisation by reflection. 
+8. Determine the wave length & velocity of ultrasonic waves in a liquid. 
+9. Study of dependence of radiation on angle for a simple dipole antenna. 
+10. Study of reflection & refraction of microwaves
+
+
