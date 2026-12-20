@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Paper 15 Laboratory"
+subtitle: "Statistical Mechanics Lab."
 img: "assets/img/bscphys/sem6.jpg"
 feature-img: "assets/img/bscphys/sem6.jpg"
-date: September 2014
+date: September 2026
 tags: [phy, utkal]
 group: "semester6"
 ---
@@ -29,27 +30,27 @@ University Press.
 * Scilab by example: M. Affouf, 2012. ISBN: 978-1479203444
 * Scilab Image Processing: L. M. Surhone. 2010, Betascript Pub., ISBN: 978613345927
 
+---
 ## Questions 
 
-### 2025 | +3-VI-S-CBCS(MS)-Sc. (H)-Core-14-(Phy.) - (Pract.) | Full Marks -25 
-**Experiment- 15, Record -5, Viva-5.**
-##### PART I | Solve one problem by using C/ C++/ Scilab. 
-* Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
-* P|ot Maxwell- Boltzmann distribution function with temperature.
-* Plot fermi - Dirac distribution function with temperature.
-* Plot- Bose -Einstein distribution function with temperature.
-* Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
+### 2026 | +3-VI-S-CBCS(MS)-Sc. (H)-Core-XIV-Phy-Pract-R&B | Full Marks -25 
+##### Answer all questions | Experiment-15, Record-5, Viva-5.
+(_Solve one problem by using C/ C++/ Scilab._)
 
+1. Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
+2. P|ot Maxwell- Boltzmann distribution function with temperature.
+3. Plot fermi - Dirac distribution function with temperature.
+4. Plot- Bose -Einstein distribution function with temperature.
+5. Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
 
 ---
-# OLD
-### +3-VI-S-CBCS(MS)-Sc. (H)-Core-14-(Phy.)_ (Pract.)
-#### 2025 | Full Marks -25 | Answer ALL questions. 
-######  Experiment- 15, Record -5, Viva-5.
-###### PART I | Solve one problem by using C/ C++/ Scilab. 
 
-* Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
-* P|ot Maxwell- Boltzmann distribution function with temperature.
-* Plot fermi - Dirac distribution function with temperature.
-* Plot- Bose -Einstein distribution function with temperature.
-* Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
+### 2025 | +3-VI-S-CBCS(MS)-Sc. (H)-Core-XIV-(Phy.)_ (Pract.) | Full Marks -25 
+##### Answer ALL questions. | Experiment-15, Record-5, Viva-5.
+(_Solve one problem by using C/ C++/ Scilab._) 
+
+1. Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
+2. P|ot Maxwell- Boltzmann distribution function with temperature.
+3. Plot fermi - Dirac distribution function with temperature.
+4. Plot- Bose -Einstein distribution function with temperature.
+5. Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
