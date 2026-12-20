@@ -11,6 +11,23 @@ group: "semester0"
 
 _This is not "DSE1 - Classical Dynamics", but Pass Practical Paper, For some students, whom it may concern,  provided by the University._
 
+### 2025 | +3-V-S-CBCS-Sc,- (P)-DSE -A/B/C - P - I -(Phy.)- Pract. | Full Marks-25
+
+1. Measure AC voltages and their time periods using a CRO.
+2. Measure DC voltage using CRO.
+3. Study the V-I characteristics of forward and reverse biased p-n junction diode.
+4. Study the characteristics of a PNP/NPN transistor in the common emitter configuration.
+5. Study the characteristics of a NAND gate and its use as an universal gate (OR, XOR, AND, NOT).
+6. Desing a combinational logic system for the truth tables of OR, XOR, AND, NOT, NOR, XNOR, NAND gates. 
+7. Verify $A+\overline A = 1, \, A.\overline A = 0, \, A.A=A, \, A+1=1$ and $A-1 =A$ using NAND gates. 
+8. Simplify the logic circuit for Boolean expression $(A+ B)(A + \overline B)(\overline A +B)$. 
+9. Simplify the logic circuit for Boolean expression $AB+ ABC+ \overline A B+ A\overline B C$. 
+10. Study half adder, full adder, half subtractor using XOR gate. 
+11. Study the working of an Astable multivibrator using IC 555 timer. 
+12. Study the working of a Monostable multivibrator using IC 555 timer. 
+13. Design a Wein-Bridge ocillater using an OP-AMP. 
+14. Desing an investing ampliffer using OP-AMP-741.
+15. Design an non-investing amplifier using OP-AMP-741.
 
 ### 2025 | +3-VI-S-CBCS(MS)-Sc. (P)-DSE -A/B/C -P-2-(Phy.)- (Pract.) | Full Marks-25 
 **Experiment-10, Viva-10, Record - 05**
