@@ -71,7 +71,7 @@ Answer any ONE questions : 15
 Record : 05 marks
 Viva voce: 05marks
 
-### 2024 | +3-IV-S-CBCS-(MS)-(Sc.)(H)- GE-I-(Phy.)-(Pract.)-(R&B) | Full Marks -25
+### 2024 | +3-IV-S-CBCS-(MS)-(Sc.)(H)- GE-II-(Phy.)-(Pract.)-(R&B) | Full Marks -25
 
 ##### PART-I | Answer any ONE questions : | [15
 1. Determine E.C.E. of copper by taking 3 readings.
