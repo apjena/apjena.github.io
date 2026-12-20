@@ -38,7 +38,7 @@ University Press.
 (_Solve one problem by using C/ C++/ Scilab._)
 
 1. Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
-2. P|ot Maxwell- Boltzmann distribution function with temperature.
+2. Plot Maxwell- Boltzmann distribution function with temperature.
 3. Plot fermi - Dirac distribution function with temperature.
 4. Plot- Bose -Einstein distribution function with temperature.
 5. Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
@@ -50,7 +50,7 @@ University Press.
 (_Solve one problem by using C/ C++/ Scilab._) 
 
 1. Plot Planck's radiation formula & compare it with Wein's Law and Rayleigh-Jem's Law.
-2. P|ot Maxwell- Boltzmann distribution function with temperature.
+2. Plot Maxwell- Boltzmann distribution function with temperature.
 3. Plot fermi - Dirac distribution function with temperature.
 4. Plot- Bose -Einstein distribution function with temperature.
 5. Plot specific heat of solids by comparing Einstein distribution function and Debye distribution function.
