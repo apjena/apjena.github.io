@@ -167,7 +167,7 @@ Derive an expression for Schrodinger's wave equation to explain the quantum conf
 <br>**OR**<br>
 With necessary diagram discuss about the sol-gel technique with their advantages and limitations. 
  
-6) With neat diagram describe the principle, working, advantages ofTransmission Electron Microscope. 
+6) With neat diagram describe the principle, working, advantages of Transmission Electron Microscope. 
 <br>**OR**<br>
 With neat diagram describe the principle, working, advantages of scanning Tunneling Microscope. 
 
@@ -234,53 +234,60 @@ Explain how carbon nano tubes are used in nano-technology.
 
 ---
 ### 2023 | +3-VI-S-CBCS(MS)-Sc(H)-DSE-III-Phy-R&B | Full Marks : 80
-
-##### PART-I | Answer the following questions : |1x12
-* Band gap (increases/decreases) with decrease of nanostructure size ?
-* Variation of density state with energy for quantum dot is expressed as _____.
-* The expression for Bohr radius is _____.
-* The synthesis process based on mechanical crushing is _____.
-* Which technique is used for the epitaxial growth of material with monolayer control ?
-* In _____ technique light is used to transfer geometrical pattern through photo mask.
-* How does crystallite size vary with XRD peak broadening ?
-* The failure of lens to focus all colours to same point is called _____ aberration.
-* The interface between two different semiconductors having different band gap is called ______.
-* Write one example of single electron device.
-* The technique which uses autoclave for nanoparticle synthesis is called _____.
-* Give one example of colloid
+##### PART-I | Answer the following questions : | 1x12
+a. Band gap (increases/decreases) with decrease of nanostructure size ? \
+b. Variation of density state with energy for quantum dot is expressed as _____. \
+c. The expression for Bohr radius is _____. \
+d. The synthesis process based on mechanical crushing is _____. \
+e. Which technique is used for the epitaxial growth of material with monolayer control ? \
+f. In _____ technique light is used to transfer geometrical pattern through photo mask. \
+g. How does crystallite size vary with XRD peak broadening ? \
+h. The failure of lens to focus all colours to same point is called _____ aberration. \
+i. The interface between two different semiconductors having different band gap is called ______. \
+j. Write one example of single electron device. \
+k. The technique which uses autoclave for nanoparticle synthesis is called _____. \
+l. Give one example of colloid
 
 ##### PART-II | Answer any eight questions of the followings: | 2x8
-* Classify various nanostructure based on dimension.
-* How are the amplitude of transmitted wave vary for step potential when E>V and E<V ?
-* What do vou mean by bottom-up approach of synthesis ?
-* Write down various steps for growth of nanomaterial in gas phase condensation process.
-* What is sputtering ?
-* What are the different information we can get from XRD technique ?
-* Why electron microscope is better than optical microscope ?
-* How does the bubble switch work ?
-* What is electrodeposition process ?
-* What are carbon nanotube and types ?
+a. Classify various nanostructure based on dimension. \
+b. How are the amplitude of transmitted wave vary for step potential when $E\gt V$ and $E\lt V$ ? \
+c. What do vou mean by bottom-up approach of synthesis ? \
+d. Write down various steps for growth of nanomaterial in gas phase condensation process. \
+e. What is sputtering ? \
+f. What are the different information we can get from XRD technique ? \
+g. Why electron microscope is better than optical microscope ? \
+h. How does the bubble switch work ? \
+i. What is electrodeposition process ? \
+j. What are carbon nanotube and types ?
 
 ##### PART-III | Answer any eight questions of the followings : | 3x8
-* What is quantum confinement ? Discuss its consequences.
-* How does the information written in magnetic data storage?
-* Explain the various interactions between colloidal particles ?
-* Write various advantages of hydrothermal process.
-* Discuss e-beam evaporation process.
-* What is the difference between scanning electron microscope and transmission electron microscope ?
-* Discuss briefly thin film LED.
-* Explain briefly the working principle of scanning tunnelling microscope.
-* Discuss orthodox theory of single electron tunnelling.
-* Discuss briefly quantum dot solar cell.
+a. What is quantum confinement ? Discuss its consequences. \
+b. How does the information written in magnetic data storage? \
+c. Explain the various interactions between colloidal particles ? \
+d. Write various advantages of hydrothermal process. \
+e. Discuss e-beam evaporation process. \
+f. What is the difference between scanning electron microscope and transmission electron microscope ? \
+g. Discuss briefly thin film LED. \
+h. Explain briefly the working principle of scanning tunnelling microscope. \
+i. Discuss orthodox theory of single electron tunnelling. \
+j. Discuss briefly quantum dot solar cell.
 
 ##### PART-IV | Answer all the questions. | 7×4
-4) Solve Schrodinger equation to explain quantum confinement of particle in a 3D box.    <br>**OR**<br>Define density of states. Derive the expression for density of states for 2D and 1D nanomaterial.
+4) Solve Schrodinger equation to explain quantum confinement of particle in a 3D box. \
+**OR** \
+Define density of states. Derive the expression for density of states for 2D and 1D nanomaterial.
 
-5) Discuss about the spray pyrolysis method for synthesis of nanomaterial.   <br>**OR**<br>Discuss about sol-gel method for synthesis of nanoparticle.
+5) Discuss about the spray pyrolysis method for synthesis of nanomaterial. \
+**OR** \
+Discuss about sol-gel method for synthesis of nanoparticle.
 
-6) Discuss the construction and working of scanning electron microscope.  <br>**OR**<br>Discuss the construction and working of atomic force microscope.
+6) Discuss the construction and working of scanning electron microscope. \
+**OR** \
+Discuss the construction and working of atomic force microscope.
 
-7) Discuss the working of optical data storage and its types.   <br>**OR**<br>What is MEMS ? Discuss its components, fabrication and various applications.
+7) Discuss the working of optical data storage and its types. \
+**OR** \
+What is MEMS ? Discuss its components, fabrication and various applications.
 
 
 ---

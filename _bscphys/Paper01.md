@@ -143,15 +143,15 @@ j. Expland $\cos z$ in Taylor series about $z = \frac{\pi}{2}$
 ---
 ### 2024 | +3-I-S-NEP-Major-I-P-1-Sc-Phy | Full Marks : 100 
 ##### PART-I | 1. Answer the following Questions. | 1x10
-a. The trace of $y=3^x$ is symmetrical about ____ axis.\
-b. The second term of Taylor series expansion for the function ${(1-x)}^{-2}$ is ____.\
+a. The trace of $y=3^x$ is symmetrical about _____ axis.\
+b. The second term of Taylor series expansion for the function ${(1-x)}^{-2}$ is _____ .\
 c. Write the unit vector perpendicular to ($\hat{i} + \hat{j}$) lies in same plane. \
-d. For any scaler function $\phi$, the value of curl grad $\phi$ is ____.\
-e. The Dirac delta function $\delta(-x)=$ _____.\
-f. The function $\tan x$ is not continuous at $x=$_____.\
+d. For any scaler function $\phi$, the value of curl grad $\phi$ is _____ .\
+e. The Dirac delta function $\delta(-x)=$ _____ .\
+f. The function $\tan x$ is not continuous at $x=$ _____ .\
 g. Does the function $f(x)$ which is continuous at $x_0$ will be necessarily differentiable at xo ? (yes/no/can not say) \
-h. The value of $\oint_c \vec{r}.\vec{dr}$ is _____.\
-i. In spherical polar co-ordinate system $\hat{r}\times\hat{\theta}=$____.\
+h. The value of $\oint_c \vec{r}.\vec{dr}$ is _____ .\
+i. In spherical polar co-ordinate system $\hat{r}\times\hat{\theta}=$ _____ .\
 j. Does the vector triple product is associative ? (yes/no/ can not say) 
 
 ##### PART-II | Answer all | 2x9 
@@ -186,16 +186,15 @@ j. Show that scalar product of two vectors remains invariant under rotations.
 
 ---
 ### 2023 | +3-I-S-CBCS(MS)-Sc(H)-Core-I-Phy-R&B | Full Marks : 60
-
 ##### PART-I | Answer the following questions. 1×8 
-a. The second term in binomial expansion of $(1+x)^{-1}$ is _____.\
-b. If $\lvert \vec A+\vec B \rvert = \lvert \vec A - \vec B \rvert $, then angle between $\vec A$ and $\vec B$ is ____.\
-c. Curl of an irrotational vector field is ______.\
-d. Value of $x\delta (x-2)$ is _____.\
-e. Given $f(x,y)=xy$, value of $\frac{\partial f}{\partial x}+\frac{\partial f}{\partial y}$ is _____.\
-f. If $\lvert \vec A \times \vec B\rvert =\vec A.\vec B$, then angle between $\vec A$ and $\vec B$ is _____.\
-g. Scalar triple product is expressed as _____.\
-h. Laplacian operator in Cartesian co-ordinate system is given by _____.
+a. The second term in binomial expansion of $(1+x)^{-1}$ is _____ .\
+b. If $\lvert \vec A+\vec B \rvert = \lvert \vec A - \vec B \rvert $, then angle between $\vec A$ and $\vec B$ is _____ .\
+c. Curl of an irrotational vector field is _____ .\
+d. Value of $x\delta (x-2)$ is _____ .\
+e. Given $f(x,y)=xy$, value of $\frac{\partial f}{\partial x}+\frac{\partial f}{\partial y}$ is _____ .\
+f. If $\lvert \vec A \times \vec B\rvert =\vec A.\vec B$, then angle between $\vec A$ and $\vec B$ is _____ .\
+g. Scalar triple product is expressed as _____ .\
+h. Laplacian operator in Cartesian co-ordinate system is given by _____ .
 
 ##### PART-II | Answer any eight of the following. | 1.5x8 
 a. Expand sinx about x=0.\
@@ -224,7 +223,7 @@ j. Show that curl of gradient of a scalar function is zero.
 ##### PART-IV | Answer the following question. | 6x4
 4) Solve the differential equations \
 a. $(e^y +1)\cos x dx + e^y \sin x dy = 0$   \
-b. $(1+x^2) dy + 2xy dx = 0$      
+b. $(1+x^2) dy + 2xy dx = 0$ 
 <br>**OR**<br>
 Trace the following curves: \
 a. $y^2(a^2+x^2)=x^2(a^2-x^2)$ \    
@@ -237,27 +236,25 @@ b. $x\ln x \frac{dy}{dx} +y=2\ln x $
 a. Prove that : $\vec a \times (\vec b \times \vec c )= (\vec a.\vec c)\vec b - (\vec a .\vec b)\vec c$. \
 b. Prove that: $(\vec a \times \vec b).(\vec c \times \vec d) = (\vec a.\vec c)(\vec b . \vec d)-(\vec a.\vec d)(\vec b.\vec c)$. 
 
-6) Derive expression for divergence of a vector in Orthogonal curvilinear coordinates and hence in Cartesian co-ordinates.     
-<br>**OR**<br>
+6) Derive expression for divergence of a vector in Orthogonal curvilinear coordinates and hence in Cartesian co-ordinates.  <br>**OR**<br>
 a. Given $\vec A = 3y^2 \hat i +4z \hat j+6y \hat k$. Find $\oint \vec A . \vec{dr}$ for the circle of radius 2 centered at (0, 0, 0) in the yz plane.  \
 b. Prove that $\delta (x^2-a^2)= \frac{1}{2a} [\delta (x+a) + \delta (x-a)]$.
 
 7) Prove the vector identity: $$ \vec \nabla \times (\vec A \times \vec B)=\vec A (\vec \nabla. \vec B) - \vec B (\vec \nabla. \vec A) + (\vec B .\vec \nabla) \vec A- (\vec A. \vec \nabla) \vec B $$
 <br>**OR**<br>
 a. Applying Stoke's theorem prove that $\oint \vec r . \vec{dr}=0$. \
-b. Show that $r^{-3}\vec r$ is a solenoidal vector, where $\vec=$ is the position vector. 
+b. Show that $r^{-3}\vec r$ is a solenoidal vector, where $\vec{r}$ is the position vector. 
 
 ---
-
 ### 2022 | +3-I-S-CBCS(MS)-Sc(H)-Core-I-Phy-R&B | Full Marks : 60
 ##### PART-I | Fill in the blank with appropriate words | 1x8
 a. What is the average value of the function $f(x) = \sin x$ in the interval $[0,\pi]$? \
 b. $x^2\frac{\partial^2f}{\partial x^2}+y^2\frac{\partial ^2f}{\partial y^2}$ is a _____ differential equation.  \
-c. The integrating factor of homogeneous equation $M.dx+N.dy=0$ is _____. \
-d. The value of $\vec{A}.(\vec{A}\times \vec{B})$ is ____ . \
-e. The scale factors of cylindrical coordinates are _____. \
-f. The value of $\int_{-\infty}^\infty \delta (x).dx =$_____. \
-g. The value of $\vec{\nabla}. r^n$ is _____. \
+c. The integrating factor of homogeneous equation $M.dx+N.dy=0$ is _____ . \
+d. The value of $\vec{A}.(\vec{A}\times \vec{B})$ is _____ . \
+e. The scale factors of cylindrical coordinates are _____ . \
+f. The value of $\int_{-\infty}^\infty \delta (x).dx =$ _____ . \
+g. The value of $\vec{\nabla}. r^n$ is _____ . \
 h. Represent Jacobian of (u,v) with respect to (x,y). 
 
 ##### PART-II | Answer any eight within two to three sentences | 1.5x8
@@ -285,17 +282,14 @@ i. Solve the equation $dy/dx = (y+1)/(x+1)$. \
 j. Write Taylor series for a real function of Real variables.
 
 ##### PART-IV | Answer within 500 words each | 6x4
-4) Derive an expression for linear Differential Equation of First order and find its solution by the Method of Integrating Factor. 
-<br>**OR**<br>
+4) Derive an expression for linear Differential Equation of First order and find its solution by the Method of Integrating Factor. <br>**OR**<br>
 a. Find the approximate value of $\sqrt{10}$ using Binomial series. \
 b. Solve the differential equation $dy/dx=(y+1)\tan x$.
 
-5) Describe and derive an expression for Exact differential.    
-<br>**OR**<br>
+5) Describe and derive an expression for Exact differential.    <br>**OR**<br>
 Explain scalar Triple product with its physical significance and important features.
 
-6) Derive an expression for velocity and accleration in cylindrical and spherical polar coordinates in 3D.    
-<br>**OR**<br>
+6) Derive an expression for velocity and accleration in cylindrical and spherical polar coordinates in 3D. <br>**OR**<br>
 a. Describe Dirac Delta function as a limit of rectangular function. \
 b. Prove that $x.\delta'(x)=-\delta(x)$.
 
@@ -304,5 +298,5 @@ b. Prove that $x.\delta'(x)=-\delta(x)$.
 a. If $x=r\cos \theta$ and $y= r\sin \theta$, evaluate $\partial(x,y)/\partial (r,\theta)$. \
 b. Prove that $\int_c \phi.d\vec{r} = \int_s \hat{n} \times \vec{\nabla} \phi.ds$ using stoke's Theorem.
 
-
+---
 <input onclick="window.print()" type="button" class="pill-button" value="Print this page" />

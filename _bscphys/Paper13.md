@@ -41,18 +41,18 @@ REF. OLD CBCS 2019 : Core XII
 * Elementary Solid State Physics - Ali Omar (Addison Wiley)
 * Solid State Physics, Gupta and Kumar, Pragati Prakashan.
 
-
+---
 ## Questions 
 
 ### 2025 | +3-V-S-CBCS(MS)-Sc(H)-Core-XII-Phy | Full Marks: 60
 ##### PART-I | Answer all Questions. | 1x8
-a. Crystal Structure = Lattice + ______. \
-b. Diffraction condition in terms of reciprocal lattice vector ($\vec{G}$) is _______. \
-c. A dispersion relation links angular frequency ($\omega$) with ______. \
-d. The dimension of ferromagnetic domain is the order of ______. \
-e. Induced dipole moment per unit electric field is known as ______. \
-f. The ration of Einstein's coefficients $B_{12}$ and $B_{21}$ is given by ______. \
-g. Effective mass of electron is given by ______. \
+a. Crystal Structure = Lattice + ______ . \
+b. Diffraction condition in terms of reciprocal lattice vector ($\vec{G}$) is ______ . \
+c. A dispersion relation links angular frequency ($\omega$) with ______ . \
+d. The dimension of ferromagnetic domain is the order of ______ . \
+e. Induced dipole moment per unit electric field is known as ______ . \
+f. The ration of Einstein's coefficients $B_{12}$ and $B_{21}$ is given by ______ . \
+g. Effective mass of electron is given by ______ . \
 h. The superconducting state is more ordered than the normal state. (True/False)
 
 ##### PART-II | Answer any eight within two to three sentences | 1.5x8
@@ -100,13 +100,13 @@ Derive London equations and discuss how its solution leads to Meissner effect.
 ### 2024 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XII-Phy
 ##### Part-I  | Qn 1 | 1x8 
 a. Crystalline solids are ________ in nature. \
-b. The FCC structure is ________. \
-c. In Einstein's theory of lattice vibration, solids vibrate with _________ frequency. \
-d. Spontaneous magnetization occurs in ________ materials. \
-e. Electronic polarizability depends on ________ . \
+b. The FCC structure is ________ . \
+c. In Einstein's theory of lattice vibration, solids vibrate with ________ frequency. \
+d. Spontaneous magnetization occurs in ______ materials. \
+e. Electronic polarizability depends on ______ . \
 f. Which level Laser is more efficient ? \
 g. Cooper pair follows statistics. \
-h. A semiconductor at OK acts as _______. 
+h. A semiconductor at OK acts as ______ . 
 
 ##### Part-II  | Qn 2 | 1.5x8
 a. Why reciprocal lattice is so named? \
@@ -152,14 +152,14 @@ What is Super Conductivity ? Describe the effect of an external magnetic field o
 ---
 ### 2022| +3-V-S-CBCS(MS)-Sc(H)-Core-XI-Phy-R&B | Full Marks:60
 ##### PART-I | Answer all questions. | 1x8
-a. The Miller indices of the plane parallel to the 'x' and 'y' axes are ______. \
-b. The reciprocal lattice for Hexagonal space lattice is _____. \
-c. At lower temperature (T), the lattice specific heat varies as _____. \
+a. The Miller indices of the plane parallel to the 'x' and 'y' axes are ______ . \
+b. The reciprocal lattice for Hexagonal space lattice is ______ . \
+c. At lower temperature (T), the lattice specific heat varies as ______ . \
 d. Which Magnetic substance can have positive permeability and negative succeptibility ? \
-e. Induced dipole moment per unit electric field is knowr as _____. \
-f. The process of achieving population inversion is known as _____. \
-g. Ouantum of lattice vibrational energy is _____. \
-h. A superconductor is a perfect _____ substance.
+e. Induced dipole moment per unit electric field is knowr as ______ . \
+f. The process of achieving population inversion is known as ______ . \
+g. Ouantum of lattice vibrational energy is ______ . \
+h. A superconductor is a perfect ______ substance.
 
 ##### PART-II | Answer any eight within two to three sentences | 1.5x8
 a. Define packing factor. \

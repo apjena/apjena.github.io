@@ -48,7 +48,33 @@ Laboratory : Credit 1
 
 ---
 ## Question
- 
+
+### 2026 | +3-II-S-NEP-Major-I-P-4-Sc-Phy-Prac-R&B | Full Marks : 20  
+**Answer any one of the given questions.** *(10)*
+
+1. Solve $\frac{dy}{dx} = xy; y(0) = 1$.
+2. Solve $\frac{dy}{dx} = x + y + 1; y(0) = 2$.
+3. $\frac{dy}{dx} = e^x; y(0) = 1$. Find $y(2)$.
+4. $\frac{dy}{dx} = 3x^2y; y(0) = 1$. Find $y(1)$.
+5. $\frac{dy}{dx} = \sin x + \cos x; y(0) = 1$. Find $y(3)$.
+6. Solve $\frac{d^2y}{dx^2} + y = 0$; given $x_0 = 0; y_0 = 1; y_1 = 2$.
+7. Solve following linear equations:  \
+   $2x + 4y + 6z = 14$  \
+   $3x - 2y + z = -3$  \
+   $4x + 2y - z = -4$  
+8. Solve following linear equations with initial guess $x=0, y=0, z=0;$ \
+   $20x + y - 2z = 17$ \
+   $3x + 20y - z = -18$ \
+   $2x - 3y + 20z = 25;$
+9. Write a matrix and find its eigen values and eigen vectors. Also find inverse matrix.
+10. Find the curve of best fit $y = e^{-ax}$ to the following data :
+| x | 0.1 | 0.3 | 0.5 | 0.7 | 0.9 | 1.1 | 1.3 | 1.5 | 1.7 | 1.9 | 2.1 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| y | 0.92 | 0.78 | 0.6 | 0.5 | 0.4 | 0.3 | 0.27 | 0.23 | 0.18 | 0.15 | 0.14 |
+11. Record 05
+12. Viva voce 05
+
+--- 
 ### 2022 | +3-III-S-CBCS-Sc(H)-Core-V-Phy-Pract.-R&B | FullMarks:25 
 
 1. Introduction to Numerical computation software Scilab : Introduction to Scilab, Advantages and disadvantages, Scilab computation software Scilab environment command window, Figure window, Edit window, Variables and arrays,

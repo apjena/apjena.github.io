@@ -97,50 +97,58 @@ j. What is Fermi temperature ?
 
 ---
 ### 2025 | +3-VI-S-CBCS(MS)-Scf(H)-Core-XIV-Phy-R&B 
-
 ##### PART-I | 1x8 | Answer all Questions. 
- * The internal energy of an ideal gas _________ during isothermal expansion.
- * The value of $\left( {\partial U}/{\partial V} \right)_T$ for an ideal gas is ________.
- * What is the value of specific heat of gas at constant pressure ($C_P$) for diatomic gas ? 
- * S.I. Unit of Entropy is _______.
- * Pressure of diffuse radiation is equal to ________ of total energy density. 
- * When temperature increases, Fermi energy _________.
- * In which statistics, the energy is not zero, even at absolute Inta zero?
- * Qantum states of a system having same energy are called _______ states.
+a. The internal energy of an ideal gas _________ during isothermal expansion. \
+b. The value of $\left( {\partial U}/{\partial V} \right)_T$ for an ideal gas is ________. \
+c. What is the value of specific heat of gas at constant pressure ($C_P$) for diatomic gas ? \
+d. S.I. Unit of Entropy is _______.\
+e. Pressure of diffuse radiation is equal to ________ of total energy density. \
+f. When temperature increases, Fermi energy _________.\
+g. In which statistics, the energy is not zero, even at absolute Inta zero? \
+h. Quantum states of a system having same energy are called _______ states.
  
- ##### PART-II | 1.5 X 8 | Answer any eight within two to three sentences 
- * Explain Thermodynamic probability.
- * Calculate the change in entropy of 10gm of water at 100°C, which is converted into steam.
- * Explain phase space and its division into cell.
- * Explain Negative Temperature.
- * Write the physical significance of Gibb's function.
- * What is degenerate Fermigas ?
- * Explain the pressure exerted by black body radiation.
- * What are Bosons ?
- * Two stars radiate maximum energy at wavelength $5600 \AA$ and $16800 \AA$ respectively. What is the ratio of their temperature ?
- * Write Limitations of Planck's quantum theory.
+##### PART-II | 1.5 X 8 | Answer any eight within two to three sentences 
+a. Explain Thermodynamic probability. \
+b. Calculate the change in entropy of 10gm of water at 100°C, which is converted into steam. \
+c. Explain phase space and its division into cell. \
+d. Explain Negative Temperature. \
+e. Write the physical significance of Gibb's function. \
+f. What is degenerate Fermigas ? \
+g. Explain the pressure exerted by black body radiation. \
+h. What are Bosons ? \
+i. Two stars radiate maximum energy at wavelength $5600 \AA$ and $16800 \AA$ respectively. What is the ratio of their temperature ? \
+j. Write Limitations of Planck's quantum theory.
  
 ##### PART-III | 2x8 | Answer any eight ofthe following (in maximum 75 words.) 
- * Explain Ultra violet catastrophe.
- * State Kirchhoff's law of radiation and give its physical significance.
- * Wein's law and Rayleigh - Jean's law are special cases of Planck's Law. Explain.
- * 20 Fermi particles are distributed in three compartments having energies - E,0 and +E respectively. Determine the value of energy of the macrostate (7, 8, 5).
- * Distinguish between Fermions and Bosons.
- * Prove that $C_P = -T (\partial^2 G / \partial T^2)_P$ where symbols have their usual physical meanings.
- * Explain Gibb's paradox.
- * Distinguish between macrostates and microstates.
- * Explain that the entropy of an isolated system in thermal equilibrium is maximum.
- * What is partition function ? Give its physical significance.
+ a. Explain Ultra violet catastrophe. \
+ b. State Kirchhoff's law of radiation and give its physical significance. \
+ c. Wein's law and Rayleigh - Jean's law are special cases of Planck's Law. Explain. \
+ d. 20 Fermi particles are distributed in three compartments having energies - E,0 and +E respectively. Determine the value of energy of the macrostate (7, 8, 5). \
+ e. Distinguish between Fermions and Bosons. \
+ f. Prove that $C_P = -T (\partial^2 G / \partial T^2)_P$ where symbols have their usual physical meanings. \
+ g. Explain Gibb's paradox. \
+ h. Distinguish between macrostates and microstates. \
+ i. Explain that the entropy of an isolated system in thermal equilibrium is maximum. \
+ j. What is partition function ? Give its physical significance.
  
 ##### PART-IV | Answer within 500 words each. | 6x4
-4) What is canonical ensemble ? Derive an expression for partition function for canonical ensemble.  <br>**OR**<br>Derive an expression for Maxwell-Boltzmann's law of energy distribution.
+4) What is canonical ensemble ? Derive an expression for partition function for canonical ensemble.\
+  **OR** \
+  Derive an expression for Maxwell-Boltzmann's law of energy distribution.
 
-5) Define entropy as per classical statistics. Then derive an expression for entropy of a two energy levels system.    <br>**OR**<br>State and prove law of equipartition of energy. Write its limitation and applications.
+5) Define entropy as per classical statistics. Then derive an expression for entropy of a two energy levels system. \
+  **OR** \
+  State and prove law of equipartition of energy. Write its limitation and applications.
 
-6) Write Fermi - Dirac distribution function. How it varies with temperature ? Then derive an expression for Fermi - energy of free electron.                            <br>**OR**<br>What are Boson ? Derive an expression for Bose - Einstein distribution function in quantum statistics.
+6) Write Fermi - Dirac distribution function. How it varies with temperature ? Then derive an expression for Fermi - energy of free electron. \
+  **OR** \
+  What are Boson ? Derive an expression for Bose - Einstein distribution function in quantum statistics.
 
-7) Derive Wein's displacement Law and Stefan - Boltzmann's law from Planck's law of black body radiation.       <br>**OR**<br>What do you mean by radiation pressure ? Show that pressure due to diffused radiation is 1/3 rd of total energy density.
+7) Derive Wein's displacement Law and Stefan - Boltzmann's law from Planck's law of black body radiation.  \
+  **OR**  \
+  What do you mean by radiation pressure ? Show that pressure due to diffused radiation is 1/3 rd of total energy density.
 
+---
 ### 2024 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60 
 ##### PART-I | Answer the following questions. | 1x8
 (a) Enthalpy is known as total heat function. (True/False) \
@@ -177,129 +185,77 @@ j. What is Fermi temperature ?
 (j) Calculate the thermodynamic probability of a system whose entropy at normal temperature and pressure is 35 J/K. (Given K=$1.38 \times 10^{-16}$ ergs/k)
 
 ##### PART-IV | Answer within 500 words each. | 6x4
-(4) Define partition function. Derive an expression for classical partition function for canonical ensemble.
-<br>**OR**<br>
-Using maxwell-Boltzmann's energy distribution formula, Derive Maxwell's law of distribution of velocities of molecules of an ideal gas.
+(4) Define partition function. Derive an expression for classical partition function for canonical ensemble. \
+  **OR** \
+  Using maxwell-Boltzmann's energy distribution formula, Derive Maxwell's law of distribution of velocities of molecules of an ideal gas.
 
-(5) State the classical principle of equipartition of energy and derive it using maxwell-Boltzmann Statistics.
-<br>**OR**<br>
-Derive an expression for Thermodynamical functions of a two energy levels system and explain negative temperature.
+(5) State the classical principle of equipartition of energy and derive it using maxwell-Boltzmann Statistics. \
+  **OR** \
+  Derive an expression for Thermodynamical functions of a two energy levels system and explain negative temperature.
 
-(6) Using the Postulates of Fermi-Dirac statistics derive an expression for the probability distribution of particles governed by Fermi-Dirac statistics.
-<br>**OR**<br>
-Considering the free electrons in a metal as a three-dimensional Fermi gas derive the expression for the internal energy and heat capacity.
+(6) Using the Postulates of Fermi-Dirac statistics derive an expression for the probability distribution of particles governed by Fermi-Dirac statistics. \
+  **OR** \
+  Considering the free electrons in a metal as a three-dimensional Fermi gas derive the expression for the internal energy and heat capacity.
 
-(7) Derive Wein's Displacement Law from Plank's Law of black body radiation.
-<br>**OR**<br>
-State and prove Kirchof's Law of Radiation. Also give its applications.
-
-### 2023 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60
-
-##### PART-I | Answer the following questions : | 1x8
-* The ensemble which allows the subsystems to allow exchange of energy as well as number of particles with a reservoir is called ____.
-* Statistical definition of entropy is given by _____.
-* The ratio of two specific heats $C_p/C_v$ in terms of degrees of freedom is expressed as _____.
-* Photon gas has (integral/half integral) spin.
-* Fermi-Dirac distribution law is given by _____.
-* Relation between emissivity (e) and absorptivity (a) for a blackbody is _____.
-* Average energy of Planck's oscillator is _____.
-* Radiation pressure for normal incidence is equal to _____.
-
-##### PART-II | Answer any eight questions of the followings: | 1.5x8
-* Define phase space.
-* Differentiate between microstate and macrostate.
-* What is chemical potential?
-* Define microcanonical ensemble.
-* State basic assumptions of Bose-Einstein statistics.
-* Give two examples of fermions.
-* Plot occupation index versus energy for all the three statistics.
-* The order of magnitude of the diffused energy received from sun at earth 's surface is $10^{-1} Joule.cm^{-2}.s^{-1}$. Calculate
-radiation pressure on the earth.
-* What is ultraviolet catastrophe ?
-* Plot energy density versus wavelength for a black body at different temperature. 
-
-##### PART-III | Answer any eight questions of the followings: | 2x8
-* Derive the relationship between most probable speed, average speed and root mean square speed.
-* Discuss briefly about Maxwell-Boltzmann statistics.
-* What is negative temperature ?
-* Calculate two specific heats $C_p$ and $C_v$ for diatomic gas at different temperature.
-* Claculate the number of different ways of arranging 10 bosons in 7 cells.
-* Calculate the number of different ways of arranging 8 fermions in 12 cells.
-* Plot and discuss Fermi function versus energy at T = 0 K and >0 K.
-* State Kirchhoff's law of blackbody radiation. What is its physical significance ?
-* Two stars radiate maximum energy at wavelength 3.6 x $10^{-7}$m and 4.8 x $10^{-7}$m, respectively. If the temperature of the first star is 16000 K, what is the temperature of second star ?
-* If the Fermi velocity of an electron in cesium is 0.73 x $10^6$ m/sec. Calculate Fermi energy and Fermi temperature.
-
-##### PART-IV | Answer all the questions. | 6x4
-4) Discuss canonical ensemble ? Derive expression for partition function for canonical ensemble.  <br>**OR**<br>Derive expression for most probable speed and root mean square speed using Maxwell-Boltzmann distribution law of molecular speed.
-
-5) Discuss Gibb's Paradox and explain how it is resolved by quantum mechanics.   <br>**OR**<br>State law of equipartition of energy and derive it using Maxwell-Boltzmann statistics.
-
-6) Discuss Bose-Einstein condensation. Why this phenomenon is not applicable to fermions ?   <br>**OR**<br>Define Fermi energy and derive an expression for it. Also derive an expression for the average energy of electron at OK in terms of Fermi energy.
-
-7) State and derive Stefan-Boltzmann Law and Wein's displacement law from Planck's law.    <br>**OR**<br>Starting from various assumptions, derive Saha's ionisation formula.
-
+(7) Derive Wein's Displacement Law from Plank's Law of black body radiation. \
+  **OR** \
+  State and prove Kirchof's Law of Radiation. Also give its applications.
 
 ---
-# OLD
-### +3-VI-S-CBCS(MS)-Scf(H)-Core-XIV-Phy-R&B 
+### 2023 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60
+##### PART-I | Answer the following questions : | 1x8
+a. The ensemble which allows the subsystems to allow exchange of energy as well as number of particles with a reservoir is called ____. \
+b. Statistical definition of entropy is given by _____. \
+c. The ratio of two specific heats $C_p/C_v$ in terms of degrees of freedom is expressed as _____. \
+d. Photon gas has (integral/half integral) spin. \
+e. Fermi-Dirac distribution law is given by _____. \
+f. Relation between emissivity (e) and absorptivity (a) for a blackbody is _____. \
+g. Average energy of Planck's oscillator is _____. \
+h. Radiation pressure for normal incidence is equal to _____.
 
-#### 2025
+##### PART-II | Answer any eight questions of the followings: | 1.5x8
+a. Define phase space. \
+b. Differentiate between microstate and macrostate. \
+c. What is chemical potential? \
+d. Define microcanonical ensemble. \
+e. State basic assumptions of Bose-Einstein statistics. \
+f. Give two examples of fermions. \
+g. Plot occupation index versus energy for all the three statistics. \
+h. The order of magnitude of the diffused energy received from sun at earth 's surface is $10^{-1} Joule.cm^{-2}.s^{-1}$. Calculate. \
+radiation pressure on the earth. \
+i. What is ultraviolet catastrophe ? \
+j. Plot energy density versus wavelength for a black body at different temperature. 
 
-###### PART-I | 1x8 | Answer all Questions. 
- * The internal energy of an ideal gas _________ during isothermal expansion.
- * The value of $\left( {\partial U}/{\partial V} \right)_T$ for an ideal gas is ________.
- * What is the value of specific heat of gas at constant pressure ($C_P$) for diatomic gas ? 
- * S.I. Unit of Entropy is _______.
- * Pressure of diffuse radiation is equal to ________ of total energy density. 
- * When temperature increases, Fermi energy _________.
- * In which statistics, the energy is not zero, even at absolute Inta zero?
- * Qantum states of a system having same energy are called _______ states.
- 
- ###### PART-II | 1.5 X 8 | Answer any eight within two to three sentences 
- * Explain Thermodynamic probability.
- * Calculate the change in entropy of 10gm of water at 100°C, which is converted into steam.
- * Explain phase space and its division into cell.
- * Explain Negative Temperature.
- * Write the physical significance of Gibb's function.
- * What is degenerate Fermigas ?
- * Explain the pressure exerted by black body radiation.
- * What are Bosons ?
- * Two stars radiate maximum energy at wavelength $5600 °A$ and $16800 °A$ respectively. What is the ratio of their temperature ?
- * Write Limitations of Planck's quantum theory.
- 
- ###### PART-III | 2x8 | Answer any eight ofthe following (in maximum 75 words.) 
- * Explain Ultra violet catastrophe.
- * State Kirchhoff's law of radiation and give its physical significance.
- * Wein's law and Rayleigh - Jean's law are special cases of Planck's Law. Explain.
- * 20 Fermi particles are distributed in three compartments having energies - E,0 and +E respectively. Determine the value of energy of the macrostate (7, 8, 5).
- * Distinguish between Fermions and Bosons.
- * Prove that $C_P = -T (\partial^2 G / \partial T^2)_P$ where symbols have their usual physical meanings.
- * Explain Gibb's paradox.
- * Distinguish between macrostates and microstates.
- * Explain that the entropy of an isolated system in thermal equilibrium is maximum.
- * What is partition function ? Give its physical significance.
- 
- ###### PART-IV | Answer within 500 words each. | 6x4
-4) What is canonical ensemble ? Derive an expression for partition function for canonical ensemble.
+##### PART-III | Answer any eight questions of the followings: | 2x8
+a. Derive the relationship between most probable speed, average speed and root mean square speed. \
+b. Discuss briefly about Maxwell-Boltzmann statistics. \
+c. What is negative temperature ? \
+d. Calculate two specific heats $C_p$ and $C_v$ for diatomic gas at different temperature. \
+e. Claculate the number of different ways of arranging 10 bosons in 7 cells. \
+f. Calculate the number of different ways of arranging 8 fermions in 12 cells. \
+g. Plot and discuss Fermi function versus energy at T = 0 K and >0 K. \
+h. State Kirchhoff's law of blackbody radiation. What is its physical significance ? \
+i. Two stars radiate maximum energy at wavelength 3.6 x $10^{-7}$m and 4.8 x $10^{-7}$m, respectively. If the temperature of the first star is 16000 K, what is the temperature of second star ? \
+j. If the Fermi velocity of an electron in cesium is 0.73 x $10^6$ m/sec. Calculate Fermi energy and Fermi temperature.
 
-###### OR
-Derive an expression for Maxwell-Boltzmann's law of energy distribution.
+##### PART-IV | Answer all the questions. | 6x4
+4) Discuss canonical ensemble ? Derive expression for partition function for canonical ensemble. \
+  **OR** \
+  Derive expression for most probable speed and root mean square speed using Maxwell-Boltzmann distribution law of molecular speed.
 
-5) Define entropy as per classical statistics. Then derive an expression for entropy of a two energy levels system.
+5) Discuss Gibb's Paradox and explain how it is resolved by quantum mechanics. \
+  **OR** \
+  State law of equipartition of energy and derive it using Maxwell-Boltzmann statistics.
 
-###### OR
-State and prove law of equipartition of energy. Write its limitation and applications.
+6) Discuss Bose-Einstein condensation. Why this phenomenon is not applicable to fermions ? \
+  **OR** \
+  Define Fermi energy and derive an expression for it. Also derive an expression for the average energy of electron at OK in terms of Fermi energy.
 
-6) Write Fermi - Dirac distribution function. How it varies with temperature ? Then derive an expression for Fermi - energy of free electron.
+7) State and derive Stefan-Boltzmann Law and Wein's displacement law from Planck's law. \
+  **OR** \
+  Starting from various assumptions, derive Saha's ionisation formula.
 
-###### OR
-What are Boson ? Derive an expression for Bose - Einstein distribution function in quantum statistics.
 
-7) Derive Wein's displacement Law and Stefan - Boltzmann's law from Planck's law of black body radiation.
- 
-###### OR
-What do you mean by radiation pressure ? Show that pressure due to diffused radiation is 1/3 rd of total energy density.
 
 ---
 <input onclick="window.print()" type="button" class="pill-button" value="Print this page" />
