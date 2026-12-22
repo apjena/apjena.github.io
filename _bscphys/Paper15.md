@@ -40,8 +40,62 @@ Old CBCS Core XIV : Statistical Mechanics
 * Statistical Mechanics: Sharma and Satyal, Kalyani Publishing
 * Basic Statistical Mechanics, Gupta and Kumar, Pragati Prakashan
 
+---
 ## Questions 
 
+### 2026 | +3-VI-S-CBCS(MS)-Sc(H)-Core-XIV-Phy-R&B | Full Marks : 60  
+##### PART-I | Answer all Questions. | (1×8)
+a. The statistical definition of entropy is \_\_\_\_.  \
+b. From Fermi-dirac statistics $n_i =$ \_\_\_\_ ?  \
+c. Phase space is \_\_\_\_ dimensional space.  \
+d. Photons obey the statistics \_\_\_\_.  \
+e. The particles obeying Maxwell-Boltzmann statistics are \_\_\_\_.  \
+f. The number of most probable macrostates for a system having odd number of particle is \_\_\_\_. \
+g. Rayleigh - Jeans law is applicable for \_\_\_\_ wavelengths.  \
+h. Photons obey Bose-Einstein statics (write true or false)  
+
+##### PART-II | Answer any eight within two to three sentences. | (1.5×8)
+a. State Wein's displacement law.  \
+b. What is density of states ?  \
+c. What is Fermi level ?  \
+d. What is phase space ? \
+e. Define Emissivity. \
+f. Write physical significance of partition function in statistical physics. \
+g. What is Fermi function ? \
+h. What do you mean by canonical ensemble ? \
+i. State law of equipartition of energy. \
+j. Is negative temperature possible ?
+
+##### PART-III | Answer any eight of the following (in maximum 75 words.) | 2x8
+a. What do you understand by a priori probability and thermodynamical probability of distribution. \
+b. Write Sackur - tetrode equation of entropy. \
+c. Find relation between specific heat capacity and degrees of freedom. \
+d. What are the postulates of statistical mechanics ? \
+e. Calculate the number of different arrangement of 7 indistinguishable particles among 4 cells of equal priori probability in obeying BE statistics. \
+f. Write Saha's ionization formula. \
+g. Compare BE and F.D. Statistics. \
+h. State Kirchhoff's law of black body radiation. \
+i. What is Bose-Einstein condensation ? \
+j. What is Fermi temperature ?
+
+##### PART-IV | Answer within 500 words each.  | 6x4
+4) Eight distinguishable particles are distributed among three compartments of equal size. Find the probability of the macrostate (i) $(4, 3, 1)$, (ii) $(3, 3, 2)$. \
+   **OR** \
+   Find the classical canonical partition function of a one dimensional linear Harmonic oscillator. Also find its average energy $\langle E \rangle$.
+
+5) What is Gibb's Paradox ? How this Paradox can be resolved ? \
+   **OR** \
+   State and prove the theorem of equipartition of energy. Give merits of this theorem.
+
+6) Consider a free electron gas. Show that the average energy per electron is $\frac{3}{5} E_f$, Where $E_f$ is the Fermi energy. Explain physically why this average energy is non-zero. \
+   **OR** \
+   Starting from Bose-Einstein energy distribution law, derive Plank's law of black body radiation.
+
+7) Derive the Stefan-Boltzmann law from Plank's law of Blackbody radiation. \
+   **OR** \
+   Deduce Wien's displacement law for the distribution of energy in black body spectrum. Explain its validity in terms of experimental results.
+
+---
 ### 2025 | +3-VI-S-CBCS(MS)-Scf(H)-Core-XIV-Phy-R&B 
 
 ##### PART-I | 1x8 | Answer all Questions. 
@@ -247,3 +301,5 @@ What are Boson ? Derive an expression for Bose - Einstein distribution function 
 ###### OR
 What do you mean by radiation pressure ? Show that pressure due to diffused radiation is 1/3 rd of total energy density.
 
+---
+<input onclick="window.print()" type="button" class="pill-button" value="Print this page" />

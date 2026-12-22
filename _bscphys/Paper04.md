@@ -47,10 +47,103 @@ Solutions to partial differential equations using  separation of variables: Lapl
 ---
 ## Questions
 
+### 2026 | +3-II-S-NEP-Major-I-P-4-Sc-Phy-R&B | Full Marks : 100  
+
+### PART-I | Answer all the following Questions. | (1x10)
+
+a. The value of $\int_{-L}^{L} \cos\left(\frac{n\pi x}{L}\right)\cos\left(\frac{m\pi x}{L}\right) dx =$ ____ if $m \neq n$.
+
+b. For periodic function of period $T$, $f(x+T) =$ ____.
+
+c. The product of any even and odd function is ____.
+
+d. The equation $x^2y'' + lxy' + my = 0$, $l$ and $m$ are constant, then the regular singular point is ____.
+
+e. The value of $P_n(1) =$ ____.
+
+f. The value of $\Gamma\left(\frac{1}{2}\right) =$ ____.
+
+g. The orthogonality relation for $P_n^m(x)$ is given by ____.
+
+h. $\text{erf}(0) =$ ____.
+
+i. The value of $\int_0^{\pi/2} \sin^p \theta \cos^q \theta =$ ____.
+
+j. What is the order of partial differential equation 
+$$\frac{\partial u}{\partial t} = 4 \frac{\partial^2 u}{\partial y^2} \text{ ?}$$
+
+### **PART-II**
+
+**2. Answer the following questions.** *(2x9)*
+
+a. State Dirichlet's condition.
+
+b. Find the value of $a_0$ and $a_n$ for $f(x) = x^2$, $-2 \le x \le 2$.
+
+c. Find the cosine series of $f(x) = x$, for the interval $0 \le x \le \pi$.
+
+d. Find the types of singular point of the given equation 
+$$x^2 y'' + \sin x y' + \cos x y = 0$$
+
+e. Show that $H_{2n}(0) = (-1)^n \frac{(2n)!}{n!}$.
+
+f. Show that $\int_0^1 f(x) = -\int_1^0 f(x)$
+
+g. Find the value of $\Gamma\left(\frac{1}{4}\right) \Gamma\left(\frac{3}{4}\right)$.
+
+h. Check if $V = \frac{5 \sin\theta \sin\phi}{r^2}$ satisfy Laplace equation.
+
+i. Show that $Y_{00}(\theta, \phi) = \sqrt{\frac{1}{4\pi}}$.
+
+**PART-III**
+
+**3. Answer any eight questions of the followings** *(5x8)*
+
+**a.** Find the complex form of Fourier Series $f(x) = x$, $-\pi < x < \pi$
+
+**b.** Using Frobenius method, Solve the equation 
+$$4xy'' + 2y' + y = 0$$
+
+**c.** Show that 
+$$\int_{-\infty}^{\infty} e^{-x^2/2} H_{2n}(x) \, dx = \frac{(2n)!}{n!} \sqrt{2\pi}$$
+
+**d.** Prove that 
+$$\beta(m,n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$$
+
+**e.** Derive the Rodrigue formula for Legendre polynomial.
+
+**f.** Show that 
+$$P_n^m(-x) = (-1)^{m+n} P_n^m(x)$$
+
+**g.** Prove that 
+$$e^{2zx - z^2} = \sum_{n=0}^{\infty} \frac{H_n(x)}{n!} z^n$$
+
+**h.** 
+$$\frac{\partial u}{\partial x} = 2\frac{\partial u}{\partial y} + u, \quad u(x,0) = 4e^{-3x}$$ 
+Solve the equation using method of separation of variable. *(Note: Printed as $4$ instead of $u$ in the image due to a typo)*
+
+**i.** Show that 
+$$\Gamma(2m) = 2^{2m-1} \pi^{-1/2} \Gamma(m) \Gamma\left(m + \frac{1}{2}\right)$$ 
+*(Note: Printed as $r^{-1/2}$ instead of $\pi^{-1/2}$ in the image due to a typo)*
+
+**j.** Prove the recurrence relation 
+$$P_n^{m+1}(x) = (1-x)^{1/2} \frac{dP_n^m(x)}{dx} + \frac{mx}{\sqrt{1-x^2}} P_n^m(x)$$
+
+##### PART-IV | Answer any four of the followings. | 8x4
+
+4. If $f(x) = 0$ for $-\pi \leq x \leq 0$ and $f(x) = x$ for $0 < x \leq \pi$, then find the Fourier Series of $f(x)$ on $[-\pi, \pi]$. Integrate term by term of the Fourier Series on $[-\pi, \pi]$.
+
+5. Prove Orthonormality property of Legendre polynomials.
+
+6. Using Frobenius method, find the general solution of Bessel's differential equation.
+
+7. From the Legendre differential equation derive the associated Legendre differential equation and state its general solution?
+
+8. Derive the solution of two dimensional Laplace equation in cylindrical co-ordinates.
+
+---
 ### 2025 | +3-II-S-NEP-Major-I-P-4-Sc-Phy | Full Marks: 100
-
 ##### PART-I | Answer all the following Questions. | 1x10
-
 1. A function is said to be odd, if $f(x)=$ _____.
 2. The value of $H_1 (x)$ is _____ .
 3. The value of Γ(3) is _____ .
