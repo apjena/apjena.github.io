@@ -4,18 +4,18 @@ title: "All quotations are Lies! (Well Sometimes)"
 tags: [quotes, collection]
 ---
 
+{::nomarkdown}
 <style>
   .quotes-wrapper {
     --q-accent: var(--link, #3b82f6);
-    --q-border: color-mix(in srgb, currentColor 14%, transparent);
-    --q-surface: color-mix(in srgb, currentColor 3.5%, transparent);
-    --q-surface-hover: color-mix(in srgb, currentColor 6.5%, transparent);
-    --q-muted: color-mix(in srgb, currentColor 65%, transparent);
+    --q-border: rgba(128, 128, 128, 0.25);
+    --q-surface: rgba(128, 128, 128, 0.05);
+    --q-surface-hover: rgba(128, 128, 128, 0.1);
+    --q-muted: rgba(128, 128, 128, 0.85);
     --q-star: #e5a93c;
     max-width: 100%;
   }
 
-  /* Compact Toolbar */
   .quotes-toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -36,13 +36,11 @@ tags: [quotes, collection]
     color: inherit;
     font-family: inherit;
     font-size: 0.88rem;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
   }
 
   .quote-input:focus {
     outline: none;
     border-color: var(--q-accent);
-    box-shadow: 0 0 0 2px color-mix(in srgb, var(--q-accent) 20%, transparent);
   }
 
   .quote-search-wrap {
@@ -75,7 +73,6 @@ tags: [quotes, collection]
     font-size: 0.86rem;
     font-weight: 500;
     cursor: pointer;
-    transition: all 0.15s ease;
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
@@ -83,7 +80,6 @@ tags: [quotes, collection]
 
   .q-btn:hover {
     background: var(--q-surface-hover);
-    border-color: color-mix(in srgb, currentColor 28%, transparent);
   }
 
   .q-btn-primary {
@@ -93,11 +89,10 @@ tags: [quotes, collection]
   }
 
   .q-btn-primary:hover {
-    opacity: 0.92;
+    opacity: 0.9;
     background: var(--q-accent);
   }
 
-  /* Collapsible Tag Cloud */
   .tag-accordion {
     margin-bottom: 1.15rem;
     border: 1px solid var(--q-border);
@@ -160,7 +155,6 @@ tags: [quotes, collection]
     background: transparent !important;
     color: inherit !important;
     cursor: pointer;
-    transition: all 0.15s ease;
     margin: 0 !important;
     line-height: 1.3;
   }
@@ -176,7 +170,6 @@ tags: [quotes, collection]
     border-color: var(--q-accent) !important;
   }
 
-  /* Compact Quote List */
   #quotesContainer {
     display: flex;
     flex-direction: column;
@@ -191,8 +184,6 @@ tags: [quotes, collection]
     border-left: 3px solid var(--q-accent) !important;
     border-radius: 7px;
     font-style: normal;
-    transition: background-color 0.15s ease;
-    animation: quoteFadeIn 0.2s ease;
   }
 
   .quote-item:hover {
@@ -245,10 +236,10 @@ tags: [quotes, collection]
     font-size: 0.72rem;
     padding: 0.05rem 0.42rem;
     border-radius: 4px;
-    background: color-mix(in srgb, currentColor 6%, transparent);
+    background: var(--q-surface-hover);
     color: var(--q-muted);
     text-decoration: none !important;
-    transition: all 0.15s ease;
+    cursor: pointer;
   }
 
   .quote-inline-tag:hover {
@@ -256,7 +247,6 @@ tags: [quotes, collection]
     color: #fff !important;
   }
 
-  /* Empty State & Pagination */
   .empty-state {
     display: none;
     text-align: center;
@@ -271,36 +261,29 @@ tags: [quotes, collection]
     text-align: center;
     margin-top: 1.25rem;
   }
-
-  @keyframes quoteFadeIn {
-    from { opacity: 0; transform: translateY(3px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
 </style>
 
 <div class="quotes-wrapper">
-  <!-- Controls Bar -->
   <div class="quotes-toolbar">
-    <button type="button" class="q-btn q-btn-primary" onclick="showRandomQuote()">
+    <button type="button" id="randomBtn" class="q-btn q-btn-primary">
       <span>🎲</span> Random
     </button>
-    <button type="button" id="resetBtn" class="q-btn" onclick="resetQuotes()" style="display: none;">
+    <button type="button" id="resetBtn" class="q-btn" style="display: none;">
       ✕ Reset
     </button>
 
     <div class="quote-search-wrap">
       <span class="quote-search-icon">🔍</span>
-      <input type="text" id="quoteSearch" class="quote-input" placeholder="Search keyword or author..." oninput="resetAndFilter()">
+      <input type="text" id="quoteSearch" class="quote-input" placeholder="Search keyword or author...">
     </div>
 
-    <select id="ratingFilter" class="quote-input" onchange="resetAndFilter()" aria-label="Filter by rating">
+    <select id="ratingFilter" class="quote-input" aria-label="Filter by rating">
       <option value="0">All Ratings</option>
       <option value="5">★★★★★ Only</option>
       <option value="4">★★★★☆ & Up</option>
     </select>
   </div>
 
-  <!-- Collapsible Auto-generated Tag Cloud -->
   {% assign all_tags = site.data.quotes | map: "tags" | compact | flatten | uniq | sort %}
   {% if all_tags.size > 0 %}
   <details id="tagAccordion" class="tag-accordion">
@@ -314,7 +297,7 @@ tags: [quotes, collection]
     <div class="tag-cloud">
       {% for tag in all_tags %}
         {% assign clean_tag = tag | downcase | strip %}
-        <button type="button" class="tag-pill" data-tag="{{ clean_tag | escape }}" onclick="selectTag(this.getAttribute('data-tag'))">
+        <button type="button" class="tag-pill" data-tag="{{ clean_tag | escape }}">
           #{{ tag }}
         </button>
       {% endfor %}
@@ -322,7 +305,6 @@ tags: [quotes, collection]
   </details>
   {% endif %}
 
-  <!-- Quotes List -->
   <div id="quotesContainer">
     {% for q in site.data.quotes %}
       {% assign rating = q.rating | default: 0 %}
@@ -342,7 +324,7 @@ tags: [quotes, collection]
             <div class="quote-inline-tags">
               {% for tag in q.tags %}
                 {% assign clean_tag = tag | downcase | strip %}
-                <a href="javascript:void(0)" class="quote-inline-tag" data-tag="{{ clean_tag | escape }}" onclick="selectTag(this.getAttribute('data-tag'))">#{{ tag }}</a>
+                <a href="javascript:void(0)" class="quote-inline-tag" data-tag="{{ clean_tag | escape }}">#{{ tag }}</a>
               {% endfor %}
             </div>
           {% endif %}
@@ -351,30 +333,39 @@ tags: [quotes, collection]
     {% endfor %}
   </div>
 
-  <!-- Empty State -->
   <div id="noResultsMsg" class="empty-state">
     <p style="margin: 0 0 0.6rem 0; font-size: 0.95rem;">No quotes match your current filters.</p>
-    <button type="button" class="q-btn" onclick="resetQuotes()">Clear Filters</button>
+    <button type="button" id="emptyResetBtn" class="q-btn">Clear Filters</button>
   </div>
 
-  <!-- Pagination / Load More Controls -->
   <div class="quotes-pagination">
     <p id="quoteCount" style="font-size: 0.82em; color: var(--q-muted); margin-bottom: 0.5rem;"></p>
-    <button type="button" id="loadMoreBtn" class="q-btn" onclick="loadMore()">Load More Quotes</button>
+    <button type="button" id="loadMoreBtn" class="q-btn">Load More Quotes</button>
   </div>
 </div>
 
 <script>
+(function() {
   const PAGE_SIZE = 25;
   let visibleLimit = PAGE_SIZE;
   let activeTag = '';
   let lastRandomIndex = -1;
 
+  const searchInput = document.getElementById('quoteSearch');
+  const ratingFilter = document.getElementById('ratingFilter');
+  const resetBtn = document.getElementById('resetBtn');
+  const emptyResetBtn = document.getElementById('emptyResetBtn');
+  const randomBtn = document.getElementById('randomBtn');
+  const loadMoreBtn = document.getElementById('loadMoreBtn');
+  const quoteCountEl = document.getElementById('quoteCount');
+  const noResultsEl = document.getElementById('noResultsMsg');
+  const tagAccordion = document.getElementById('tagAccordion');
+  const activeTagLabel = document.getElementById('activeTagLabel');
+
   function selectTag(tag) {
     activeTag = (activeTag === tag) ? '' : tag;
-    const accordion = document.getElementById('tagAccordion');
-    if (accordion && activeTag) {
-      accordion.open = true;
+    if (tagAccordion && activeTag) {
+      tagAccordion.open = true;
     }
     resetAndFilter();
   }
@@ -389,3 +380,16 @@ tags: [quotes, collection]
     filterQuotes();
   }
 
+  function updateActivePills() {
+    document.querySelectorAll('.tag-pill').forEach(function(pill) {
+      const isMatch = activeTag && pill.getAttribute('data-tag') === activeTag;
+      pill.classList.toggle('active', Boolean(isMatch));
+    });
+    if (activeTagLabel) {
+      activeTagLabel.textContent = activeTag ? ' • #' + activeTag : '';
+    }
+  }
+
+  function filterQuotes() {
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    const minRating = ratingFilter ? (parseInt(ratingFilter.value, 10) || 0) : 0;
