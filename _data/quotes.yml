@@ -9,9 +9,9 @@
   tags: [coding, action]
 
 - text: |
-    "It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better.
+    It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better.
 
-    The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again."
+    The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again.
   author: "Theodore Roosevelt"
   rating: 5
   tags: [courage, perseverance, leadership]
@@ -19,10 +19,7 @@
 - text: "The business of life is to go forward."
   author: "Unknown"
   rating: null
-  tags:
-    - resilience
-    - grit
-    - mindset
+  tgs: [resilience, grit, mindset]
 
 - text: "Challenges are the charm of life."
   author: "Unknown"

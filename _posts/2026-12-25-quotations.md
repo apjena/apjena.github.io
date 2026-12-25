@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "My Curated Quotations"
+title: "All quotations are Lies! (Well Sometimes)"
 tags: [quotes, collection]
 ---
 
@@ -108,7 +108,7 @@ function updateActivePills(query) {
 function filterQuotes() {
   document.getElementById('resetBtn').style.display = 'none';
   const query = document.getElementById('quoteSearch').value.toLowerCase();
-  const minRating = parseInt(document.getElementById('ratingFilter').value);
+  const minRating = parseInt(document.getElementById('ratingFilter').value || 0);
   
   updateActivePills(query);
 
