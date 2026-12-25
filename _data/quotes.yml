@@ -18,12 +18,12 @@
 
 - text: "The business of life is to go forward."
   author: "Unknown"
-  rating: null
+  rating: 2
   tgs: [resilience, grit, mindset]
 
 - text: "Challenges are the charm of life."
   author: "Unknown"
-  rating: null
+  rating: 1
   tags:
     - resilience
     - grit
@@ -31,7 +31,7 @@
 
 - text: "Our greatest glory is not in never falling, but in rising every time we fall."
   author: "Unknown"
-  rating: null
+  rating: 4
   tags:
     - resilience
     - grit

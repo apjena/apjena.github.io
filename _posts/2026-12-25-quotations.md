@@ -108,7 +108,7 @@ function updateActivePills(query) {
 function filterQuotes() {
   document.getElementById('resetBtn').style.display = 'none';
   const query = document.getElementById('quoteSearch').value.toLowerCase();
-  const minRating = parseInt(document.getElementById('ratingFilter').value || 0);
+  const minRating = parseInt(document.getElementById('ratingFilter').value);
   
   updateActivePills(query);
 
