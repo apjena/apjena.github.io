@@ -1,0 +1,9 @@
+- text: "Simplicity is the ultimate sophistication."
+  author: "Leonardo da Vinci"
+  rating: 5
+  tags: [design, minimalism, wisdom]
+
+- text: "Talk is cheap. Show me the code."
+  author: "Linus Torvalds"
+  rating: 4
+  tags: [coding, action]
