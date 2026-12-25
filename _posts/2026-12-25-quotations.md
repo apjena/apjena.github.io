@@ -55,7 +55,9 @@ tags: [quotes, collection]
 <div id="quotesContainer">
   {% for q in site.data.quotes %}
   <blockquote class="quote-item" data-rating="{{ q.rating }}" data-tags="{{ q.tags | join: ',' | downcase }}">
-    <p>"{{ q.text }}"</p>
+    <div class="quote-body">
+      {{ q.text | markdownify }}
+    </div>
     <footer>
       — <strong>{{ q.author }}</strong> 
       <span>({% for i in (1..q.rating) %}★{% endfor %})</span>
