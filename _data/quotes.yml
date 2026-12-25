@@ -15,3 +15,606 @@
   author: "Theodore Roosevelt"
   rating: 5
   tags: [courage, perseverance, leadership]
+
+- text: "The business of life is to go forward."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Challenges are the charm of life."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Our greatest glory is not in never falling, but in rising every time we fall."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Beginning of all great things are small."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Success is never final and failure never fatal. It is courage that counts."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "To win is not always success. To lose is not always failure."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Grand success grows in the fertile soil of perseverance."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Adversity reveals genius, prosperity conceals it."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Try even if you fail, but do not fail to try."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "However long the night, dawn will break."
+  author: "African proverb"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "If everybody was satisfied with himself, there would be no heroes."
+  author: "Mark Twain"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Success is a journey, not a destination."
+  author: "Ben Sweetland"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Well begun is half done."
+  author: "Unknown"
+  rating: null
+  tags:
+    - resilience
+    - grit
+    - mindset
+- text: "Since happiness and effectiveness depend upon the kind of thoughts we think, it is absolutely impossible to be happy if we think unhappiness-producing thoughts."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "The trouble with the future is that it arrives before we are ready for it."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "A man is but the product of his thoughts; what he thinks, that he becomes."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "What really matters is what happens in you, not to you."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "The very first step in self-restraint is the restraint of thought."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Character is the result of two things: mental attitude and the way we spend our time."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Choose the highest ideal and live your life up to that."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Beauty is how you feel inside and it reflects in your face."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Years wrinkle the skin, but to give up enthusiasm wrinkles the soul."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "An honest man is the noblest work of God."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "A wise man is not one who talks wisely, but who lives wisely."
+  author: "Unknown"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Trust yourself; then you will know how to love."
+  author: "Goethe"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "The only tyrant I accept in this world is the still voice within."
+  author: "Gandhiji"
+  rating: null
+  tags:
+    - thoughts
+    - character
+    - self-mastery
+- text: "Two things indicate a weak mind: to be silent when it is proper to speak, and to speak when it is proper to be silent."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "It takes less time to do a thing right than to explain why you did it wrong."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Knowledge is like money: the more one gets, the more one craves."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "An ounce of discretion is worth a pound of learning."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Those who pretend to know what they don't will be thought ignorant of even what they know."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "You cannot be anything if you want to be everything."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "The great man learns only what he wants to learn; the mediocre man learns what others think he should learn."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Opinion should be formed with great caution — and changed with greater caution."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Where reason fails, instinct can guide us."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "The more you study, the more you discover your ignorance."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "It is a good thing to learn caution by the misfortunes of others."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Next to acquiring good friends, the best acquisition is that of good books."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "An autobiography usually reveals nothing bad about its writer except its memory."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "If the first button of your coat is wrongly buttoned, all the rest are crooked."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Never make a major decision when you are tired, ill, or drunk."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Deeds, however harsh, are better than the hell of uncertainty."
+  author: "Unknown"
+  rating: null
+  tags:
+    - wisdom
+    - learning
+    - judgment
+- text: "Patience and gentleness are power."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Shared joys are doubled joys, and shared sorrows are half sorrows."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Faults are thick when love is thin."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Politeness is to human nature what warmth is to wax."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "The manner of giving is worth more than the gift."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "To be trusted is a greater compliment than to be loved."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "The small courtesies sweeten life; the greater ennoble it."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "The golden rule of friendship is to listen to others as you would have them listen to you."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Tact is the knack of making a point without making an enemy."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "We find in others what is in us."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "To do something for oneself is satisfactory; to do it for someone you love is thrilling."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "They who forgive most shall be most forgiven."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Those who fall in love easily at first sight may fall out of it just as easily."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "Be not too familiar with your servants; at first it may beget love, but in the end it will breed contempt."
+  author: "Unknown"
+  rating: null
+  tags:
+    - relationships
+    - love
+    - social grace
+- text: "As long as people believe in absurdities, they will continue to commit atrocities."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "It is far more honourable to fail than to cheat."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Flattery corrupts both the receiver and the giver."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Pride is the never-failing vice of fools."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Flatterers are the worst kind of enemies."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "The confession of evil works is the first beginning of good works."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Vanity leads to adversity."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Truth is as hard as a diamond and as tender as a blossom."
+  author: "Unknown"
+  rating: null
+  tags:
+    - ego
+    - flattery
+    - integrity
+- text: "Quality needs no recommendation; it only needs introduction."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "The prickly thorn often bears soft roses."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "There is goodness and greatness in simplicity, not in wealth."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Fame is the perfume of good actions."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Beware of little expenses; a small leak will sink a great ship."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Every good suggestion is at first impracticable, every noble work impossible."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Unhappiness is best defined as the difference between our talents and our expectations."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "The circumstances of others seem good to us, while ours seem good to others."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "A miser grows rich by seeming poor; an extravagant man grows poor by seeming rich."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "There is no genius in life like the genius of energy and activity."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Every authority comes with corresponding responsibility."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Some merchants forget the trade and use only the tricks."
+  author: "Unknown"
+  rating: null
+  tags:
+    - work
+    - money
+    - craft
+- text: "Man can move mountains by faith."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "Keep your face to the sunshine, and you cannot see the shadows."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "The greatest artist is he who lives the finest life."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "God plus desire is man; man minus desire is God."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "God gives the shoulder according to the burden."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "Man evolved to God; God involved in man."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "Prayer is the contemplation of the facts of life from the highest point of view."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "The worth of a thing is known by the want of it."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "God gives and forgives; man gets and forgets."
+  author: "Unknown"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
+- text: "I believe in the immortality of the soul because I have within me immortal longings."
+  author: "Helen Keller"
+  rating: null
+  tags:
+    - faith
+    - transcendence
+    - outlook
