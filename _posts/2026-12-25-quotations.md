@@ -1,17 +1,39 @@
 ---
 layout: post
-title: "All quotes are Lies(sometimes!)."
+title: "My Curated Quotations"
 tags: [quotes, collection]
 ---
 
+<style>
+  .quote-input {
+    padding: 0.45rem 0.75rem;
+    border: 1px solid var(--border, #ccc);
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+  }
+  .tag-pill {
+    font-size: 0.8em !important;
+    padding: 0.15rem 0.6rem !important;
+    border-radius: 20px !important;
+    margin: 0 !important;
+  }
+  .tag-pill.active {
+    background-color: var(--link, #337ab7) !important;
+    color: #fff !important;
+    border-color: var(--link, #337ab7) !important;
+  }
+</style>
+
 <!-- Controls Bar -->
-<div style="margin-bottom: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
-  <button type="button" onclick="showRandomQuote()" style="cursor: pointer;">🎲 Random Quote</button>
-  <button type="button" id="resetBtn" onclick="resetQuotes()" style="display: none; cursor: pointer;">Show All</button>
+<div style="margin-bottom: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
+  <button type="button" class="button" onclick="showRandomQuote()">🎲 Random Quote</button>
+  <button type="button" id="resetBtn" class="button" onclick="resetQuotes()" style="display: none;">Show All</button>
   
-  <input type="text" id="quoteSearch" placeholder="Search keyword or author..." onkeyup="resetAndFilter()" style="flex: 1; min-width: 180px;">
+  <input type="text" id="quoteSearch" class="quote-input" placeholder="Search keyword or author..." onkeyup="resetAndFilter()" style="flex: 1; min-width: 180px;">
   
-  <select id="ratingFilter" onchange="resetAndFilter()">
+  <select id="ratingFilter" class="quote-input" onchange="resetAndFilter()">
     <option value="0">All Ratings</option>
     <option value="5">★★★★★ Only</option>
     <option value="4">★★★★☆ & Up</option>
@@ -23,7 +45,7 @@ tags: [quotes, collection]
 <div style="margin-bottom: 1.5rem; display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center;">
   <small style="opacity: 0.8;">Keywords:</small>
   {% for tag in all_tags %}
-    <button type="button" class="tag-pill" onclick="selectTag('{{ tag | downcase }}')" style="font-size: 0.8em; padding: 0.15rem 0.5rem; border-radius: 12px; cursor: pointer;">
+    <button type="button" class="button tag-pill" data-tag="{{ tag | downcase }}" onclick="selectTag('{{ tag | downcase }}')">
       #{{ tag }}
     </button>
   {% endfor %}
@@ -51,7 +73,7 @@ tags: [quotes, collection]
 <!-- Pagination / Load More Controls -->
 <div style="text-align: center; margin-top: 1.5rem;">
   <p id="quoteCount" style="font-size: 0.85em; opacity: 0.75;"></p>
-  <button type="button" id="loadMoreBtn" onclick="loadMore()" style="cursor: pointer; padding: 0.5rem 1.2rem;">Load More Quotes</button>
+  <button type="button" id="loadMoreBtn" class="button" onclick="loadMore()">Load More Quotes</button>
 </div>
 
 <script>
@@ -74,11 +96,20 @@ function loadMore() {
   filterQuotes();
 }
 
+function updateActivePills(query) {
+  document.querySelectorAll('.tag-pill').forEach(pill => {
+    const isMatch = query && pill.getAttribute('data-tag') === query;
+    pill.classList.toggle('active', isMatch);
+  });
+}
+
 function filterQuotes() {
   document.getElementById('resetBtn').style.display = 'none';
   const query = document.getElementById('quoteSearch').value.toLowerCase();
   const minRating = parseInt(document.getElementById('ratingFilter').value);
   
+  updateActivePills(query);
+
   let matchedCount = 0;
   let shownCount = 0;
   
@@ -100,7 +131,6 @@ function filterQuotes() {
     }
   });
 
-  // Update counter and Load More button visibility
   document.getElementById('quoteCount').innerText = `Showing ${shownCount} of ${matchedCount} quotes`;
   document.getElementById('loadMoreBtn').style.display = (shownCount < matchedCount) ? 'inline-block' : 'none';
 }
@@ -114,6 +144,7 @@ function showRandomQuote() {
     el.style.display = (index === randomIndex) ? '' : 'none';
   });
   
+  updateActivePills('');
   document.getElementById('resetBtn').style.display = 'inline-block';
   document.getElementById('loadMoreBtn').style.display = 'none';
   document.getElementById('quoteCount').innerText = 'Showing 1 random quote';
@@ -127,6 +158,5 @@ function resetQuotes() {
   resetAndFilter();
 }
 
-// Run once on initial page load to apply pagination immediately
 document.addEventListener('DOMContentLoaded', filterQuotes);
 </script>
