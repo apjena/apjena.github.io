@@ -68,9 +68,11 @@ Laboratory : Credit 1
    $2x - 3y + 20z = 25;$
 9. Write a matrix and find its eigen values and eigen vectors. Also find inverse matrix.
 10. Find the curve of best fit $y = e^{-ax}$ to the following data :
+
 | x | 0.1 | 0.3 | 0.5 | 0.7 | 0.9 | 1.1 | 1.3 | 1.5 | 1.7 | 1.9 | 2.1 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | y | 0.92 | 0.78 | 0.6 | 0.5 | 0.4 | 0.3 | 0.27 | 0.23 | 0.18 | 0.15 | 0.14 |
+
 11. Record 05
 12. Viva voce 05
 

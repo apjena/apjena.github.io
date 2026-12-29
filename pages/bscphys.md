@@ -7,8 +7,10 @@ subtitle: "Under Utkal University"
 feature-img: "assets/img/pexels/computer.jpeg"
 tags: [Page, phy, utkal]
 ---
+{% comment %}
 * This will become a table of contents (this text will be scrapped).
 {:toc}
+{% endcomment %}
 
 # Physics Honours in Colleges Utkal University 
 
@@ -141,11 +143,7 @@ Government of Odisha provides the following subjects:
 	* Core XXII-  Electronics
 	* Core XXIII-  Laboratory: Optics and Modern Physics Lab
       
-
-
 --------
-
-
 
 ### QUESTION BANK
 
@@ -233,6 +231,8 @@ Government of Odisha provides the following subjects:
 </div> <!--accordion-->
 
 ----
+<details>
+  <summary> CBCS Model 2019 </summary>
 ## CBCS Model syllabus 2019
 Prior to the adoption of the National Education Policy (NEP) 2020, Utkal University implemented the Model Syllabus 2019 as prescribed by DHE, Odisha. This system served as the standardized educational framework for undergraduate programs across the state prior to the current reforms. The DHE, Odisha, had developed the 2019 syllabus to standardize undergraduate education across the state's universities and colleges. This system typically operated under a **CBCS (Choice Based Credit System)** framework and a semester-based structure, which was the prevailing system nationwide before the holistic restructuring mandated by NEP 2020.
 
@@ -242,149 +242,38 @@ The structure of the three-year B.Sc. Physics Honours program at Utkal Universit
 
 |Course Type, Credits (Theory + Practical + Tutorial) | Course Name |
 |-----------------------------------------------------|-------------|
-| *Semester 1*       | Tot. Cr. :24, Marks: 400 |
+| **Semester 1**       | **Tot. Cr. :24, Marks: 400** |
 | AECC I | English/ MIL Communication/ Environmental Science | 
-      
-<table>
-  <thead>
-    <tr>
-      <th>Course Type<br>
-        Credits (Theory + Practical + Tutorial)</th>
-      <th>Course Name</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td colspan="2"><strong>Semester 1</strong>
-      Tot. Cr. :24, Marks: 400</td>
-    </tr>
-    <tr>
-      <td><strong>AECC-I</strong>(2+0+0)</td>
-      <td>English/ MIL Communication/ Environmental Science</td>
-    </tr>
-    <tr>
-      <td><strong>Core-I</strong> (4+2+0)</td>
-      <td>Mathematical Physics-I<br/> (Calculus &amp; Vectors)</td>
-    </tr>
-    <tr>
-      <td><strong>Core-II</strong> (4+2+0)</td>
-      <td>Mechanics</td>
-    </tr>
-    <tr>
-      <td><strong>GE-I</strong> (4+2+0) or (5+0+1)</td>
-      <td>GE-1.1 (Chemistry/ Mathematics)</td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Semester II</strong>
-      Tot. Cr. :24, Marks: 400</td>
-    </tr>
-    <tr>
-      <td><strong>AECC-II</strong> (2+0+0)</td>
-      <td>Environmental Science/ English/ MIL Communication</td>
-    </tr>
-    <tr>
-      <td><strong>Core-III</strong> (4+2+0)</td>
-      <td>Electricity and Magnetism</td>
-    </tr>
-    <tr>
-      <td><strong>Core-IV</strong> (4+2+0)</td>
-      <td>Waves and Optics</td>
-    </tr>
-    <tr>
-      <td><strong>GE-II</strong> (4+2+0) or (5+0+1)</td>
-      <td>GE-2.1 (Mathematics/ Chemistry)</td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Semester III</strong>
-      Tot. Cr. :28, Marks: 500</td>
-    </tr>
-    <tr>
-      <td><strong>Core-V</strong> (4+2+0)</td>
-      <td>Mathematical Physics-II</br> (Fourier series,  Polynomials & PDE)</td>
-    </tr>
-    <tr>
-      <td><strong>Core-VI</strong> (4+2+0)</td>
-      <td>Thermal Physics</td>
-    </tr>
-    <tr>
-      <td><strong>Core-VII</strong> (4+2+0)</td>
-      <td>Analog Systems and Applications</td>
-    </tr>
-    <tr>
-      <td><strong>SEC-I</strong> (2+0+0)</td>
-      <td>Skill Enhancement Course-I (from Physics)</td>
-    </tr>
-    <tr>
-      <td><strong>GE-III</strong> (4+2+0) or (5+0+1)</td>
-      <td>GE-1.2 (Chemistry/ Mathematics)</td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Semester IV</strong>
-      Tot. Cr. :28, Marks: 500</td>
-    </tr>
-    <tr>
-      <td><strong>Core-VIII</strong> (4+2+0)</td>
-      <td>Mathematical Physics-III</br>(Complex Analysis & Integral transforms)</td>
-    </tr>
-    <tr>
-      <td><strong>Core-IX</strong> (4+2+0)</td>
-      <td>Elements of Modern Physics</td>
-    </tr>
-    <tr>
-      <td><strong>Core-X</strong> (4+2+0)</td>
-      <td>Digital Systems and Applications</td>
-    </tr>
-    <tr>
-      <td><strong>SEC-II</strong> (2+0+0)</td>
-      <td>Skill Enhancement Course-II (from Physics)</td>
-    </tr>
-    <tr>
-      <td><strong>GE-IV</strong> (4+2+0) or (5+0+1)</td>
-      <td>GE-2.2 (Mathematics/ Chemistry)</td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Semester V</strong>
-      Tot. Cr. :24, Marks: 400</td>
-    </tr>
-    <tr>
-      <td><strong>Core-XI</strong> (4+2+0)</td>
-      <td>Quantum Mechanics and Applications</td>
-    </tr>
-    <tr>
-      <td><strong>Core-XII</strong> (4+2+0)</td>
-      <td>Solid State Physics</td>
-    </tr>
-    <tr>
-      <td><strong>DSE-I</strong> (5+0+1)</td>
-      <td>Classical Dynamics </td>
-    </tr>
-    <tr>
-      <td><strong>DSE-II</strong> (5+0+1)</td>
-      <td>Nuclearand and Particle Physics</td>
-    </tr>
-    <tr>
-      <td colspan="2">
-      <strong>Semester VI</strong>
-      Tot. Cr. :24, Marks: 400</td>
-    </tr>
-    <tr>
-      <td><strong>Core-XIII</strong> (4+2+0)</td>
-      <td>Electromagnetic Theory</td>
-    </tr>
-    <tr>
-      <td><strong>Core-XIV</strong> (4+2+0)</td>
-      <td>Statistical Mechanics</td>
-    </tr>
-    <tr>
-      <td><strong>DSE-III</strong> (5+0+1)</td>
-      <td>Nano Materials and Applications</td>
-    </tr>
-    <tr>
-      <td><strong>DSE-IV</strong> (6) or (4+2+0)</td>
-      <td>Project OR Basic Instrumentation </td>
-    </tr>
-  </tbody>
-</table>
+| Core-I (4+2+0) | Mathematical Physics-I : (Calculus &amp; Vectors) |
+| Core-II (4+2+0)| Mechanics |
+| GE-I (4+2+0) or (5+0+1) | GE-1.1 (Chemistry or Mathematics) |
+| **Semester II** |  **Tot. Cr. :24, Marks: 400** |
+| AECC-II (2+0+0) | Environmental Science/ English/ MIL Communication |
+| Core-III (4+2+0)| Electricity and Magnetism |
+| Core-IV (4+2+0) | Waves and Optics |
+| GE-II (4+2+0) or (5+0+1) | GE-2.1 (Mathematics or Chemistry) |
+| **Semester III** | **Tot. Cr. :28, Marks: 500** |
+| Core-V (4+2+0) | Mathematical Physics-II : (Fourier series,  Polynomials & PDE) |
+| Core-VI (4+2+0) | Thermal Physics |
+| Core-VII (4+2+0) | Analog Systems and Applications |
+| SEC-I (2+0+0) | Skill Enhancement Course-I (from Physics) | 
+| GE-III (4+2+0) or (5+0+1) | GE-1.2 (Chemistry or Mathematics) |
+| **Semester IV** | **Tot. Cr. :28, Marks: 500** |
+| Core-VIII (4+2+0) |Mathematical Physics-III (Complex Analysis & Integral transforms) |
+| Core-IX (4+2+0) | Elements of Modern Physics|
+| Core-X (4+2+0) | Digital Systems and Applications|
+| SEC-II (2+0+0) | Skill Enhancement Course-II (from Physics) |
+| GE-IV (4+2+0) or (5+0+1) | GE-2.2 (Mathematics or Chemistry) |
+| **Semester V** | **Tot. Cr. :24, Marks: 400** |
+| Core-XI (4+2+0) | Quantum Mechanics and Applications |
+| Core-XII (4+2+0) | Solid State Physics |
+| DSE-I (5+0+1) | Classical Dynamics |
+| DSE-II (5+0+1) | Nuclearand and Particle Physics |
+| **Semester VI** | **Tot. Cr. :24, Marks: 400** |
+| Core-XIII (4+2+0) |  Electromagnetic Theory |
+| Core-XIV (4+2+0) | Statistical Mechanics |
+| DSE-III (5+0+1) | Nano Materials and Applications |
+| DSE-IV (6) or (4+2+0) | Project or Basic Instrumentation |
 
 * Total Core Papers =14, DSE = 4, Credit =148, Marks = 2600.
 * Credits for Core Courses, Generic Electives & DSE 4:: Theory + Practical:: 4+2.
@@ -397,4 +286,4 @@ The structure of the three-year B.Sc. Physics Honours program at Utkal Universit
 |Without Practical | 20 | 80 |-- | 50 Theory +10 Tutorial |
 |With Practical| 15|60|25|40 Theory +20 Tutorial|
 
-
+</details>
