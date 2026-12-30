@@ -98,7 +98,7 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 {: .table-striped}
 
 
-### Physics Papers
+### Physics Papers (Comparison with CBCS 2019)
 Model Curriculum for Three/Four Year Degree Course (With Multiple Entry /Exit Option) Based 
 on NEP-2020 for Physics by Odisha State Higher Education Council, Bhubaneswar, 
 Government of Odisha provides the following subjects:
@@ -142,6 +142,45 @@ Government of Odisha provides the following subjects:
 	* Core XXII-  Electronics
 	* Core XXIII-  Laboratory: Optics and Modern Physics Lab
       
+
+| CBCS 2019 MODEL | NEP 2020 MODEL |
+| :--- | :--- |
+| **Semester** | **I** |
+| Core course-I Mathematical Physics-I | Core course-I Mathematical Physics-I |
+| Core course-II Mechanics | Core course-II Mechanics |
+| **Semester** | **II** |
+| Core course-III Electricity and Magnetism | Core course-III Electricity and Magnetism |
+| Core course-IV Waves and Optics | Core IV - Mathematical Physics-II |
+| **Semester** | **III** |
+| Core course-V Mathematical Physics-II | Core V- Waves and Optics |
+| Core course-VI Thermal Physics | Core VI- Mathematical Physics-III |
+| Core course-VII Analog Systems and Applications | Core VII- Thermal Physics |
+| **Semester** | **IV** |
+| Core course-VIII Mathematical Physics III | Core VIII- Analog Systems |
+| Core course-IX Elements of Modern Physics | Core IX- Basic Instrumentation |
+| Core course-X Digital Systems and Applications | Core X- Nuclear and Particle Physics |
+| **Semester** | **V** |
+| Core course-XI Quantum Mechanics & Applications | Core XI- Digital Systems |
+| Core course-XII Solid State Physics | Core XII- Quantum Mechanics and Applications |
+| Discipline Specific Elective -1 | Core XIII- Solid State Physics |
+| Discipline Specific Elective -2 | |
+| **Semester** | **VI** |
+| Core course-XIII Electro-magnetic Theory | Core XIV- Electromagnetic Theory |
+| Core course-XIV Statistical Mechanics | Core XV- Statistical Mechanics |
+| Discipline Specific Elective 3 | |
+| Discipline Specific Elective -4 / PROJECT | |
+| **Semester** | **VII (4th Yr)** |
+| -- | Core XVI-  Mathematical Methods in Physics |
+| -- | Core XVII-  Classical Mechanics |
+| -- | Core XVIII-  QUANTUM MECHANICS |
+| -- | Core XIX-  LABORATORY: COMPUTATIONAL PHYSICS |
+| **Semester** | **VIII (4th Yr)** |
+| -- | Core XX-  Classical Electrodynamics |
+| -- | Core XXI-  QUANTUM MECHANICS-II |
+| -- | Core XXII-  Electronics |
+| -- | Core XXIII-  Laboratory: Optics and Modern Physics Lab |
+{: .table-striped}
+
 --------
 
 ### QUESTION BANK
@@ -231,9 +270,8 @@ Government of Odisha provides the following subjects:
 
 ----
 <details markdown="1">
-<summary>Click to expand</summary>
+<summary>## CBCS Model syllabus 2019</summary>
 
-## CBCS Model syllabus 2019
 Prior to the adoption of the National Education Policy (NEP) 2020, Utkal University implemented the Model Syllabus 2019 as prescribed by DHE, Odisha. This system served as the standardized educational framework for undergraduate programs across the state prior to the current reforms. The DHE, Odisha, had developed the 2019 syllabus to standardize undergraduate education across the state's universities and colleges. This system typically operated under a **CBCS (Choice Based Credit System)** framework and a semester-based structure, which was the prevailing system nationwide before the holistic restructuring mandated by NEP 2020.
 
 The structure of the three-year B.Sc. Physics Honours program at Utkal University, under the 2019 DHE, Odisha CBCS model syllabus, was divided into six semesters with specific course types: Core Courses (CC), Ability Enhancement Compulsory Courses (AECC), Skill Enhancement Courses (SEC), and Discipline Specific Elective (DSE) courses. 
