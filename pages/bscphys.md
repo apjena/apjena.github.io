@@ -287,5 +287,6 @@ The structure of the three-year B.Sc. Physics Honours program at Utkal Universit
 |-------------|-----|-----|-----------|----------------|
 |Without Practical | 20 | 80 |-- | 50 Theory +10 Tutorial |
 |With Practical| 15|60|25|40 Theory +20 Tutorial|
+{: .table-striped}
 
 </details>
