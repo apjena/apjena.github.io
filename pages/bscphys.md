@@ -103,7 +103,7 @@ Government of Odisha provides the following subjects:
 ---
 
 ## National Education Policy(NEP) 2020
-## <details markdown="1">
+<details markdown="1">
 <summary>National Education Policy(NEP) 2020</summary>
 
 The implementation of NEP 2020 introduced a significant paradigm shift in Education sector, most notably through the establishment of the **Four-Year Undergraduate Programme (FYUP)**. Key features of the new system include **flexible multiple entry and exit points**, an updated credit architecture, and a strong emphasis on interdisciplinary studies and vocational skills, moving away from the previous prescriptive model.
@@ -235,7 +235,8 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 
 ----
 
-## <details markdown="1">
+## CBCS Model syllabus 2019
+<details markdown="1">
 <summary>CBCS Model syllabus 2019</summary>
 
 Prior to the adoption of the National Education Policy (NEP) 2020, Utkal University implemented the Model Syllabus 2019 as prescribed by DHE, Odisha. This system served as the standardized educational framework for undergraduate programs across the state prior to the current reforms. The DHE, Odisha, had developed the 2019 syllabus to standardize undergraduate education across the state's universities and colleges. This system typically operated under a **CBCS (Choice Based Credit System)** framework and a semester-based structure, which was the prevailing system nationwide before the holistic restructuring mandated by NEP 2020.
