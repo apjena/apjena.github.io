@@ -15,7 +15,7 @@ tags: [Page, phy, utkal]
 {% assign groupnames = site.bscphys | group_by: 'group' %}
 {% for group in groupnames %}
 
-{% comment %}
+
 ---
 <div class="dropdown">
   <button class="dropbtn">{{ group.name | capitalize }}</button>
@@ -26,7 +26,7 @@ tags: [Page, phy, utkal]
   </div>
 </div>
 
-{% endcomment %}
+{% comment %}
 ---
 <details name="sem"><summary><h3><svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -51,7 +51,7 @@ tags: [Page, phy, utkal]
 {% endfor %}
 </ol>
 </details>
-
+{% endcomment %}
 
 {% endfor %}
 
