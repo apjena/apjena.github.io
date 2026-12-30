@@ -30,7 +30,7 @@ footer_text: >
 paginate: 8
 paginate_path: "/blog/page:num"
 excerpt: false                                           # Or "truncate" (first 250 characters), "false" to disable
-post_navigation: true
+post_navigation: false
 color_image: /assets/img/lineart.png                    # A bit transparent for color posts.
 
 # Features
@@ -40,6 +40,9 @@ katex: true           # Enable if using math markup
 #mermaid: false default      # Enable mermaid-js for diagrams, use theme: base, forest, dark, default, neutral
 google_analytics:         # Measurement ID, e.g. "G-00000"
 cookie_consent: false     # To respect the usage of cookies
+kramdown:
+  parse_block_html: true
+
 
 # PORTFOLIO
 collections:
