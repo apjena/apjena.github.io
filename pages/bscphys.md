@@ -1,9 +1,9 @@
 --- 
 layout: page
-title: BSc Physics 
+title: BSc Physics (H) 
 bootstrap: true
 permalink: /bscphys/
-subtitle: "Under Utkal University" 
+subtitle: "Colleges under Utkal University" 
 feature-img: "assets/img/pexels/computer.jpeg"
 tags: [Page, phy, utkal]
 ---
@@ -11,8 +11,6 @@ tags: [Page, phy, utkal]
 * This will become a table of contents (this text will be scrapped).
 {:toc}
 {% endcomment %}
-
-# Physics Honours in Colleges Utkal University 
 
 {% assign groupnames = site.bscphys | group_by: 'group' %}
 {% for group in groupnames %}
@@ -57,13 +55,13 @@ tags: [Page, phy, utkal]
 
 {% endfor %}
 
-
+---
 
 ## National Education Policy(NEP) 2020
 
 The implementation of NEP 2020 introduced a significant paradigm shift in Education sector, most notably through the establishment of the **Four-Year Undergraduate Programme (FYUP)**. Key features of the new system include **flexible multiple entry and exit points**, an updated credit architecture, and a strong emphasis on interdisciplinary studies and vocational skills, moving away from the previous prescriptive model.
 
-Utkal University offers for its affiliated Colleges, **Single Major (Honours) Two Minor Scheme** in lieu of the earler existing **Honours** curriculum. Effective from the **2024–25** academic session, Utkal University has implemented the <b>National Education Policy (NEP) 2020</b> for all undergraduate degree courses. Under the new structure, every paper culminates in a final examination worth a total of **100 marks**. This final exam weightage is 50% for subjects with a practical component and 60% for purely non-practical (theory) subjects, to the gradesheet. Previously known  <b>Honours Core Papers</b> are now officially referred to as <b>Major Papers</b>. Despite changes in examination question patterns and paper redistribution, the core syllabus content of relevant subjects remains consistent with the corresponding new major papers. 
+Utkal University offers for its affiliated Colleges, **Single Major (Honours) Two Minor Scheme** in lieu of the earler existing **Honours** curriculum. Effective from the **2024–25** academic session, Utkal University has implemented the **National Education Policy (NEP) 2020** for all undergraduate degree courses. Under the new structure, every paper culminates in a final examination worth a total of **100 marks**. This final exam weightage is 50% for subjects with a practical component and 60% for purely non-practical (theory) subjects, to the gradesheet. Previously known  **Honours Core Papers** are now officially referred to as **Major Papers**. Despite changes in examination question patterns and paper redistribution, the core syllabus content of relevant subjects remains consistent with the corresponding new major papers. 
 
 Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its affiliated colleges in place of the Honours stream. The **Physics Single Major two Minors (Chemistry & Math)** will have the following Paper structure as per the regulations of OSHEC.
 
@@ -77,11 +75,11 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 |SEC | --       | 1           | -- | -- | 2  | 3  |
 |VAC | 1 (ES & DM) | -- | 2 | -- | 3 | 4 |
 |CES | --- | --- | --- | Paper 1 | --- | --- |
+{: .table-striped}
 
-
-Community Engagement & Service(CES)/ Fieldwork/ Internship.<br>
-Papers with 4 credits each: Major(15×4), Minor(6×4), AEC(2×4) & CES(1×4) = 96.<br>
-Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
+* Community Engagement & Service(CES)/ Fieldwork/ Internship.
+* Papers with 4 credits each: Major(15×4), Minor(6×4), AEC(2×4) & CES(1×4) = 96.
+* Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
 
 ### Distribution of Marks
 **Every paper has full marks 100 irrespective of credit in a course/ Paper**. In the structured grading system all papers are initially worth a nominal 100 marks, but the components are weighted differently when contributing to the final grade. **The Semester end Theory examination shall be for 100 marks of three hours duration**. However, the weightage shall be 50 or 60 for papers with or without Practical component, respectively. The weightage breakdown provided is as follows:
@@ -97,6 +95,7 @@ Papers with 3 credits each: MDC(3×3), SEC(3×3) & VAC(4×3) = 30.
 | Semester end Practical marks | -- | 20 |
 | Mid Semester Practical marks | -- | 10 |
 | Total Maximum Marks | **100** | **100** |
+{: .table-striped}
 
 
 ### Physics Papers
@@ -231,10 +230,9 @@ Government of Odisha provides the following subjects:
 </div> <!--accordion-->
 
 ----
+<details markdown="1">
+<summary>Click to expand</summary>
 
-<details>
-  <summary> CBCS Model 2019 </summary>
-	
 ## CBCS Model syllabus 2019
 Prior to the adoption of the National Education Policy (NEP) 2020, Utkal University implemented the Model Syllabus 2019 as prescribed by DHE, Odisha. This system served as the standardized educational framework for undergraduate programs across the state prior to the current reforms. The DHE, Odisha, had developed the 2019 syllabus to standardize undergraduate education across the state's universities and colleges. This system typically operated under a **CBCS (Choice Based Credit System)** framework and a semester-based structure, which was the prevailing system nationwide before the holistic restructuring mandated by NEP 2020.
 
@@ -276,6 +274,7 @@ The structure of the three-year B.Sc. Physics Honours program at Utkal Universit
 | Core-XIV (4+2+0) | Statistical Mechanics |
 | DSE-III (5+0+1) | Nano Materials and Applications |
 | DSE-IV (6) or (4+2+0) | Project or Basic Instrumentation |
+{: .table-striped}
 
 * Total Core Papers =14, DSE = 4, Credit =148, Marks = 2600.
 * Credits for Core Courses, Generic Electives & DSE 4:: Theory + Practical:: 4+2.
