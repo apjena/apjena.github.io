@@ -7,6 +7,7 @@ img: "assets/img/bscphys/sem1.jpg"
 date: April, 08 2026
 tags: [phy, utkal, comp]
 group: "semester1"
+render_with_liquid: false
 ---
 
 # Introductory Program
