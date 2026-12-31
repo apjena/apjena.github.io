@@ -16,6 +16,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 <details>
 <summary>Jekyll, Type on strap theme alternatives planned!</summary>
 
+
 ### Quarto based!
 * Template from the home [page](https://quarto.org/docs/output-formats/html-themes.html).
 * Quarto academic minimally designed template by [**Dr Ganghe**](https://drganghe.github.io/quarto-academic-website-template/).
@@ -27,6 +28,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 ### On general look out:
 * _Quarto private repo to public gh pages using github_.
 
+
 </details>
 
 ---
@@ -34,6 +36,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 <details>
 <summary>All the Pages...</summary>
 
+List of all the pages:
 <ul class="fa-ul" >
 {% for item in site.html_pages %}
   <li>
@@ -42,13 +45,15 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 {% endfor %}
 </ul>
 
+
 </details>
 
 ---
 
 <details markdown="1">
-<summary>All the Posts... (Available in home, though.)</summary>
+<summary>All the Posts... </summary>
 
+Though, available in _home_.
 {% for item in site.posts %}
 * [{{ item.title }}]({{ site.baseurl }}{{ item.url }})
  {% if item.author %} by {{ item.author }}{% endif %}{% endfor %}
