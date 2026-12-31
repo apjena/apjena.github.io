@@ -85,8 +85,8 @@ Government of Odisha provides the following subjects:
 ---
 
 ## National Education Policy(NEP) 2020
-<details markdown="1">
-<summary>National Education Policy(NEP) 2020</summary>
+<details>
+<summary class="sem-banner">National Education Policy(NEP) 2020</summary>
 
 The implementation of NEP 2020 introduced a significant paradigm shift in Education sector, most notably through the establishment of the **Four-Year Undergraduate Programme (FYUP)**. Key features of the new system include **flexible multiple entry and exit points**, an updated credit architecture, and a strong emphasis on interdisciplinary studies and vocational skills, moving away from the previous prescriptive model.
 
