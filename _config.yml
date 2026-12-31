@@ -54,6 +54,12 @@ collections:
     output: true
     permalink: /:collection/:name
 
+defaults:
+  - scope:
+      path: ""
+      type: "bscphys" 
+    values:
+      render_with_liquid: false
 
 # BUILD SETTINGS
 sass:
