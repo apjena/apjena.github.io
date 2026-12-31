@@ -87,7 +87,7 @@ Government of Odisha provides the following subjects:
 ## National Education Policy(NEP) 2020
 <details>
 <summary class="sem-banner">National Education Policy(NEP) 2020</summary>
-
+<span>
 The implementation of NEP 2020 introduced a significant paradigm shift in Education sector, most notably through the establishment of the **Four-Year Undergraduate Programme (FYUP)**. Key features of the new system include **flexible multiple entry and exit points**, an updated credit architecture, and a strong emphasis on interdisciplinary studies and vocational skills, moving away from the previous prescriptive model.
 
 Utkal University offers for its affiliated Colleges, **Single Major (Honours) Two Minor Scheme** in lieu of the earler existing **Honours** curriculum. Effective from the **2024–25** academic session, Utkal University has implemented the **National Education Policy (NEP) 2020** for all undergraduate degree courses. Under the new structure, every paper culminates in a final examination worth a total of **100 marks**. This final exam weightage is 50% for subjects with a practical component and 60% for purely non-practical (theory) subjects, to the gradesheet. Previously known  **Honours Core Papers** are now officially referred to as **Major Papers**. Despite changes in examination question patterns and paper redistribution, the core syllabus content of relevant subjects remains consistent with the corresponding new major papers. 
@@ -126,6 +126,7 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 | Total Maximum Marks | **100** | **100** |
 {: .table-striped}
 
+</span>
 </details>
 
 --------
