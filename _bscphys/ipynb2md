@@ -1,0 +1,11 @@
+Without yaml, this file would be ignored by liquid.
+
+[apjena@Best ]$ jupyter nbconvert --to markdown CppCBCSPhysics1.ipynb 
+[NbConvertApp] Converting notebook CppCBCSPhysics1.ipynb to markdown
+[NbConvertApp] Writing 10574 bytes to CppCBCSPhysics1.md
+
+Sometimes '{{' in generated thow a liquid conversion error in gh pages building on push to github build.
+To fix this, change '{{' to '{ {' manually, or by command: 
+[apjena@Best ]$ sed -i 's/{{/{ {/g' CppCBCSPhysics1.md
+
+
