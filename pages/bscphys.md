@@ -25,7 +25,7 @@ tags: [phy, utkal]
   </div>
 </div>
 
-{% comment %}
+{% comment %} {% endcomment %}
 <details name="sem">
   <summary>
     <h3>
@@ -54,7 +54,7 @@ tags: [phy, utkal]
     {% endfor %}
   </ol>
 </details>
-{% endcomment %}
+
 {% endfor %}
 
 ### QUESTION BANK
