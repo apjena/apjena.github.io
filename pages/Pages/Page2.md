@@ -16,6 +16,7 @@ tags: [sample, markdown, html, apj]
 - _italicks_
 
 <details markdown='1'><summary>Expand / Collapse</summary>
+
 This is a detail folded.  A line space needed to render table or math. How long can it run? As long as the aragraph is not broken... 
 
 $$\alpha + t = 5$$
@@ -27,27 +28,15 @@ No, as long as the details tag is not broken!!!
 
 </details>
 
-$$\alpha + t = 5$$
-------
-R  | T | S
-------
+### Text colors
 
-
-
-
-###Text color
-
-<span style='background-color:#ffcb2e;'>Text with background color / highlight</span>
-
-<span style='color:#3333ff;'>Text foreground color</span>
-
-<span style='text-shadow: 0px 0px 6px #FF0000;'>Text with colored outline</span> / <span style='text-shadow: 0px 0px 2px #0000FF; color: white'>Text with colored outline</span>
-
-$$
+* <span style='background-color:#ffcb2e;'>Text with background color / highlight</span>
+* <span style='color:#3333ff;'>Text foreground color</span>
+* <span style='text-shadow: 0px 0px 6px #FF0000;'>Text with colored outline</span> / <span style='text-shadow: 0px 0px 2px #0000FF; color: white'>Text with colored outline</span>
+* $$
 U = \langle H(q, p) \rangle = \int H(q, p) \rho(q, p) d^{\otimes N}q d^{\otimes N}p
 $$
-
-[testlinkmarkor](pages/Pages/CppCBCSPhysics1.ipynb)
+* [testlinkmarkor](pages/Pages/CppCBCSPhysics1.ipynb)
 
 <style>
 mark{

@@ -84,7 +84,6 @@ Government of Odisha provides the following subjects:
 
 ---
 
-## National Education Policy(NEP) 2020
 <details markdown="1" class="sem-accordion">
 <summary class="sem-banner">National Education Policy(NEP) 2020</summary>
 
@@ -130,7 +129,6 @@ Utkal University has adopted  Single Major (Honours) Two Minor Scheme for its af
 
 --------
 
-## CBCS Model syllabus 2019
 <details markdown="1" class="sem-accordion">
 <summary class="sem-banner">CBCS Model syllabus 2019</summary>
 

@@ -11,10 +11,13 @@ header:
   overlay_image: assets/img/header/headerbanner.jpg
 bootstrap: true
 ---
+
+{% comment %}
 ## Contents
 {:.no_toc}
 * This will become a table of contents (this text will be scrapped).
 {:toc}
+{% endcomment %}
  
 
 # Observations so far
@@ -55,13 +58,16 @@ bootstrap: true
 <path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg> 
 
-# expand collapse
-<details>
+# Expand Collapse
+
+<details markdown="1">
   <summary>* Energy Stored in an Inductor</summary>
+
   The energy \(U\) stored in an inductor is given by $$U=\frac{1}{2}LI^{2}$$. $$U=\frac{1}{2}\times 0.5\times (2)^{2}=\mathbf{1.0}\text{\ J}$$
+
 </details>
 
-<details>
+<details markdown="1">
   <summary>Lorentz Force Laws</summary>
 
   The Lorentz Force is the total force \(\mathbf{F}\) exerted on a charge \(q\) moving with velocity \(\mathbf{v}\) in the presence of an electric field \(\mathbf{E}\) and a magnetic field \(\mathbf{B}\):\(\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times \mathbf{B})\) 
@@ -481,4 +487,3 @@ ctx.fillRect(10, 10, 150, 75);                    // Step 3: Draw a filled recta
             }
         }
 </script>
-

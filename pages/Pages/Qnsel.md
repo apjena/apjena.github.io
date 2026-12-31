@@ -9,27 +9,27 @@ icon: "fa-home"                    # Will Display only the fontawesome icon (her
 tags: [sample, markdown, html, apj]
 ---
 
-    <h2>Select Question Paper</h2>
+# Select Question Paper
 
-    <div class="form-group">
+   <div class="form-group">
         <label for="classSelect">Choose Class:</label>
         <select id="classSelect" onchange="updateSubjects()">
             <option value="">-- Select Class --</option>
             <option value="class10">Class 10</option>
             <option value="class12">Class 12</option>
         </select>
-    </div>
+   </div>
 
-    <div class="form-group">
+   <div class="form-group">
         <label for="subjectSelect">Choose Subject:</label>
         <select id="subjectSelect" disabled>
             <option value="">-- Select Class First --</option>
         </select>
-    </div>
+   </div>
 
-    <button onclick="viewQuestions()">View Questions</button>
+   <button onclick="viewQuestions()">View Questions</button>
 
-    <script>
+<script>
         // Define subject options for each class
         const classData = {
             "class10": ["Mathematics", "Science", "English", "Social Science"],
@@ -70,4 +70,4 @@ tags: [sample, markdown, html, apj]
                 alert("Please select both Class and Subject!");
             }
         }
-    </script>
+</script>
