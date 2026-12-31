@@ -152,43 +152,98 @@ h1.load{
   }
 
 // Gemini dropdown accordian for bscphy page
+<style>
 .sem-accordion {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.85rem;
+  border: 1px solid #dbeafe;
+  border-left: 5px solid #1e3a8a; /* Classic navy accent */
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sem-accordion:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 4px 10px rgba(30, 58, 138, 0.08);
 }
 
 .sem-banner {
-  /* Replicates your red-to-transparent fade without fixed widths */
-  background: linear-gradient(90deg, #ff0000 0%, rgba(255, 0, 0, 0) 65%);
-
-  /* Typography matching your SVG */
-  color: #ffffff;
-  font-family: Optima, Candara, 'Noto Sans', sans-serif;
-  font-size: 1.875rem; /* Equivalent to 30px */
-  font-weight: bold;
-
-  /* Layout & Spacing */
-  padding: 0.75rem 1rem;
-  border-radius: 4px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 0.9rem 1.2rem;
   cursor: pointer;
-  list-style: none; /* Hides default arrow in some browsers */
+  list-style: none;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  transition: background-color 0.15s ease;
 }
 
-/* Hides the default disclosure triangle in Safari/Chrome */
+.sem-banner:hover {
+  background-color: #eff6ff; /* Subtle ice-blue hover tint */
+}
+
 .sem-banner::-webkit-details-marker {
   display: none;
 }
 
-/* Optional: Adds a subtle custom indicator that rotates when opened */
-.sem-banner::before {
-  content: '▶';
-  font-size: 0.9rem;
-  margin-right: 0.75rem;
-  transition: transform 0.2s ease;
+.sem-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 500;
 }
 
-.sem-accordion[open] .sem-banner::before {
+.sem-badge {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.sem-chevron {
+  color: #1e3a8a;
+  transition: transform 0.2s ease;
+  font-size: 0.8rem;
+}
+
+.sem-accordion[open] .sem-chevron {
   transform: rotate(90deg);
 }
 
+.sem-list {
+  margin: 0;
+  padding: 1rem 1.5rem 1rem 2.5rem;
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.sem-list li {
+  padding: 0.45rem 0;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.sem-list .fa-li {
+  color: #1e3a8a; /* Navy book icon */
+}
+
+.sem-list a {
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sem-list a:hover {
+  color: #1e3a8a;
+  text-decoration: underline;
+}
