@@ -83,6 +83,109 @@ tags: [phy, utkal]
 
 ---
 
+<style>
+.sem-accordion {
+  margin-bottom: 0.85rem;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #b91c1c; /* Deep academic red accent */
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.sem-accordion:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.sem-banner {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 0.9rem 1.2rem;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sem-banner::-webkit-details-marker {
+  display: none;
+}
+
+/* Course count pill + rotating chevron */
+.sem-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.sem-chevron {
+  transition: transform 0.2s ease;
+  font-size: 0.8rem;
+}
+
+.sem-accordion[open] .sem-chevron {
+  transform: rotate(90deg);
+}
+
+/* Styled course list inside */
+.sem-list {
+  margin: 0;
+  padding: 1rem 1.5rem 1rem 2.5rem;
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.sem-list li {
+  padding: 0.45rem 0;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.sem-list a {
+  color: #b91c1c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sem-list a:hover {
+  text-decoration: underline;
+}
+</style>
+
+{% assign groupnames = site.bscphys | group_by: 'group' | sort: 'name' %}
+{% for group in groupnames %}
+<details name="sem" class="sem-accordion">
+  <summary class="sem-banner">
+    <span>{{ group.name | default: "Uncategorized" | capitalize }}</span>
+    <span class="sem-meta">
+      <span>{{ group.items.size }} {% if group.items.size == 1 %}course{% else %}courses{% endif %}</span>
+      <span class="sem-chevron">▶</span>
+    </span>
+  </summary>
+  <ol class="fa-ul sem-list">
+    {% for class in group.items %}
+      <li>
+        <span class="fa-li"><i class="fa-solid fa-book"></i></span>
+        <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
+        {% if class.subtitle %} <span style="color: #64748b;">— {{ class.subtitle }}</span> {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</details>
+{% endfor %}
+
+
+---
+
 ### QUESTION BANK
 
 <div class="accordion">
