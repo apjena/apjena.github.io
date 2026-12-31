@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Waves of Thoughts" #About
+subtitle: "Being had a Beginning !!!"
 permalink: /about/
 feature-img: "assets/img/pexels/travel.jpeg"
 tags: [core]
