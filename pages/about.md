@@ -9,9 +9,17 @@ tags: [core]
   The page is maintained by A. P. Jena,serving **some** of the educational needs of **some** students!
 </marquee>
 
+<div class="marquee-container">
+  <span class="marquee-text">
+    The page is maintained by A.P.J, serving <strong>some</strong> of the educational needs of <strong>some</strong> students!
+  </span>
+</div>
+
+This webpage delivers curated resources in a focused, distraction-free space. Built for a select group of learners, it prioritizes ease of use and clear information over unnecessary technical complexity.
+
 This webpage is designed to deliver curated content in a controlled, streamlined, and user-friendly manner for a select audience, prioritizing simplicity and convenience over technical complexity.
 
-<details>
+<details markdown="1">
 <summary>Jekyll, Type on strap theme alternatives planned!</summary>
 
 ### Quarto based!
