@@ -12,7 +12,7 @@ tags: [phy, utkal]
 {:toc}
 {% endcomment %}
 
-{% assign groupnames = site.bscphys | group_by: 'group' %}
+{% assign groupnames = site.bscphys | group_by: 'group' | sort: 'name' %}
 {% for group in groupnames %}
 
 ---
@@ -56,7 +56,7 @@ tags: [phy, utkal]
 
 ## Cleaned by Gemini
 
-{% assign groupnames = site.bscphys | group_by: 'group' %}
+{% assign groupnames = site.bscphys | group_by: 'group' | sort: 'name' %}
 {% for group in groupnames %}
 <hr>
 <div class="dropdown">
