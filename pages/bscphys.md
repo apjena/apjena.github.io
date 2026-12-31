@@ -25,7 +25,8 @@ tags: [phy, utkal]
   </div>
 </div>
 
-{% comment %} {% endcomment %}
+{% comment %} 
+{% endcomment %}
 <details name="sem">
   <summary>
     <h3>
@@ -295,3 +296,54 @@ The structure of the three-year B.Sc. Physics Honours program at Utkal Universit
 {: .table-striped}
 
 </details>
+
+<svg width="300" height="100" viewBox="0 0 300 100" xmlns="http://w3.org">
+  <!-- Ground line -->
+  <line x1="0" y1="80" x2="300" y2="80" stroke="#000" stroke-width="2" />
+  
+  <!-- Stick man -->
+  <g id="stickman">
+    <!-- Head -->
+    <circle cx="10" cy="10" r="10" fill="gray" />
+    
+    <!-- Mouth (Smile: changed control points to curve downward) -->
+    <path d="M6 13s1.5 3 4 3 4-3 4-3" fill="none" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Eyes -->
+    <circle cx="7" cy="8" r="1.2" fill="aqua"/>
+    <circle cx="13" cy="8" r="1.2" fill="aqua"/>
+    
+    <!-- Body -->
+    <line x1="10" y1="20" x2="10" y2="50" stroke="#000" stroke-width="2" />
+    
+    <!-- Left Arm (pivots from shoulder at 10, 25) -->
+    <line x1="10" y1="25" x2="10" y2="45" stroke="#000" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-25 10 25; 25 10 25; -25 10 25" dur="1s" repeatCount="indefinite" />
+    </line>
+    
+    <!-- Right Arm (swings opposite to left arm) -->
+    <line x1="10" y1="25" x2="10" y2="45" stroke="#000" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="25 10 25; -25 10 25; 25 10 25" dur="1s" repeatCount="indefinite" />
+    </line>
+    
+    <!-- Left Leg (pivots from hip at 10, 50) -->
+    <line x1="10" y1="50" x2="10" y2="80" stroke="#000" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="20 10 50; -20 10 50; 20 10 50" dur="1s" repeatCount="indefinite" />
+    </line>
+    
+    <!-- Right Leg (swings opposite to left leg) -->
+    <line x1="10" y1="50" x2="10" y2="80" stroke="#000" stroke-width="2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-20 10 50; 20 10 50; -20 10 50" dur="1s" repeatCount="indefinite" />
+    </line>
+
+    <!-- Forward Walking Motion -->
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      from="-20 0" 
+      to="310 0" 
+      dur="8s" 
+      repeatCount="indefinite"
+    />
+  </g>
+</svg>
