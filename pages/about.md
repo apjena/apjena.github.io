@@ -16,8 +16,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 <details markdown="1" class="sem-accordion">
 <summary class="sem-banner">Jekyll, Type on strap theme alternatives planned!</summary>
 
-
-<h3> Quarto based!</h3>
+### Quarto based!
 * Template from the home [page](https://quarto.org/docs/output-formats/html-themes.html).
 * Quarto academic minimally designed template by [**Dr Ganghe**](https://drganghe.github.io/quarto-academic-website-template/).
 * So does this [link](https://drganghe.github.io/quarto-academic-site-examples.html) from his own site examples.
@@ -25,7 +24,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 * Another guide by Sham Shanny [here](https://samanthacsik.github.io/RLadiesSB-quarto-websites/).
 * Another slightly heavy Francis site example [here](https://mickael.canouil.fr/).
 
-<h3>On general look out:</h3>
+### On general look out:
 * _Quarto private repo to public gh pages using github_.
 
 </details>
