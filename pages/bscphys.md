@@ -5,7 +5,7 @@ bootstrap: true
 permalink: /bscphys/
 subtitle: "Colleges under Utkal University" 
 feature-img: "assets/img/pexels/computer.jpeg"
-tags: [Page, phy, utkal]
+tags: [phy, utkal]
 ---
 {% comment %}
 * This will become a table of contents (this text will be scrapped).
@@ -14,7 +14,6 @@ tags: [Page, phy, utkal]
 
 {% assign groupnames = site.bscphys | group_by: 'group' %}
 {% for group in groupnames %}
-
 
 ---
 <div class="dropdown">
@@ -53,6 +52,52 @@ tags: [Page, phy, utkal]
 </details>
 {% endcomment %}
 
+{% endfor %}
+
+## Cleaned by Gemini
+
+{% assign groupnames = site.bscphys | group_by: 'group' %}
+{% for group in groupnames %}
+<hr>
+<div class="dropdown">
+  <button class="dropbtn">{{ group.name | default: "Uncategorized" | capitalize }}</button>
+  <div class="dropdown-content">
+    {% for class in group.items %}
+      <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
+    {% endfor %}
+  </div>
+</div>
+
+{% comment %}
+<details name="sem">
+  <summary>
+    <h3>
+      <svg width="400" height="60" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="gradient-{{ forloop.index }}">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="100%" stop-color="#000000" />
+          </linearGradient>
+          <mask id="mask-{{ forloop.index }}">
+            <rect x="0" y="0" width="250" height="60" fill="url(#gradient-{{ forloop.index }})" />
+          </mask>
+        </defs>
+        <rect x="0" y="0" width="250" height="60" fill="red" mask="url(#mask-{{ forloop.index }})" />
+        <text fill="#ffffff" font-size="30" font-family="Optima" x="10" y="30">{{ group.name | capitalize }}</text>
+      </svg>
+    </h3>
+  </summary>
+  <ol class="fa-ul">
+    {% for class in group.items %}
+      <li>
+        <span class="fa-li"><i class="fa-solid fa-book"></i></span>
+        <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
+        {% if class.subtitle %} - {{ class.subtitle }} {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</details>
+{% endcomment %}
 {% endfor %}
 
 ---
