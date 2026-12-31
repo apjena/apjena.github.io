@@ -13,7 +13,7 @@ tags: [core]
 
 This webpage delivers curated resources in a focused, distraction-free space. Built for a select group of learners, it prioritizes ease of use and clear information over unnecessary technical complexity.
 
-<details class="sem-accordion">
+<details markdown="1" class="sem-accordion">
 <summary class="sem-banner">Jekyll, Type on strap theme alternatives planned!</summary>
 
 
@@ -32,7 +32,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 
 ---
 
-<details class="sem-accordion">
+<details markdown="1" class="sem-accordion">
 <summary class="sem-banner">All the Pages...</summary>
 
 List of all the pages:
@@ -48,7 +48,7 @@ List of all the pages:
 
 ---
 
-<details markdown="1">
+<details markdown="1" class="sem-accordion">
 <summary class="sem-banner">All the Posts... </summary>
 
 Though, available in _home_.
