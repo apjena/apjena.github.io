@@ -24,7 +24,7 @@ header_text: Welcome to the waves           # Change Blog header text
 header_feature_image: assets/img/header/headerbanner.jpg         #assets/img/header/triangular.jpeg
 header_feature_image_responsive: true
 footer_text: >
-  2025; Powered by <a href="https://jekyllrb.com/">Jekyll</a> based on <a href="https://github.com/sylhare/Type-on-Strap">Type on Strap</a> theme and proudly hosted on <a href="https://github.com">GitHub</a>.
+  2027; Powered by <a href="https://jekyllrb.com/">Jekyll</a> based on <a href="https://github.com/sylhare/Type-on-Strap">Type on Strap</a> theme handholding by Google (& Gemini) and proudly hosted on <a href="https://github.com">GitHub</a>.
 
 # BLOG & PAGINATION
 paginate: 8

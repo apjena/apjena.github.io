@@ -36,7 +36,7 @@ No, as long as the details tag is not broken!!!
 * $$
 U = \langle H(q, p) \rangle = \int H(q, p) \rho(q, p) d^{\otimes N}q d^{\otimes N}p
 $$
-* [testlinkmarkor](pages/Pages/CppCBCSPhysics1.ipynb)
+* [testlinkmarkor](pages/Pages/Page1.md)
 
 <style>
 mark{

@@ -1,15 +1,15 @@
 ---
-layout: page
-title: comp2
-author: apjena
-toc: true
-entries_layout: grid
-author_profile: true
-hide: true
-header:
-  overlay_image: assets/img/header/headerbanner.jpg
+layout: post
+title: "Paper 2 Prac:comp2"
+subtitle: "Introduction to C in Computation 1"
+feature-img: "assets/img/bscphys/sem1.jpg"
+img: "assets/img/bscphys/sem1.jpg"
+date: April, 08 2026
+tags: [phy, utkal, comp]
+group: "semester1"
 ---
-# Learning C for CBCS Physics Hons.
+
+# Learning C for NEP-2020 Physics Hons.
 ## Preliminaries
 Before we begin, about this platform **Google Colab**. This platform is Google's _give back_ contribution to the community, offering a Jupyter-like Python execution environment online, similar to Google Drive file. It provides a Unix console, numerous libraries and GPU access etc.. which is sufficient for our purposes even in the free version. It provides gnu compilers for C, C++, Fortran, Java out of the box. Text documentation supports Markdown. Thanks Google!
 
@@ -529,7 +529,7 @@ Syntax: `datatype array_name[size_of_arrays];`
 `datatype array_name[size_of_rows][size_of_columns];`
 For e.g. : `int a[10]; float b[5]`
 * In C, array index starts from 0. `a[3]` array has elements `a[0], a[1] and a[2]`.
-* Array Initialization: `int a[5]={2,4,34,3,4};` `int b[3][2]=\{\{11,12\},\{21,22\},\{31,32\}\};` NOTE: This initialization can not take array size as an initialized variable as compiler wouldn't know the size to allocate. So, only `#define SIZE 3` COMPILER TIME CONSTANT WOULD WORK.
+* Array Initialization: `int a[5]={2,4,34,3,4};` `int b[3][2]={{11,12},{21,22},{31,32}};` NOTE: This initialization can not take array size as an initialized variable as compiler wouldn't know the size to allocate. So, only `#define SIZE 3` COMPILER TIME CONSTANT WOULD WORK.
 
 
 
