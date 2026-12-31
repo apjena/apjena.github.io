@@ -13,7 +13,7 @@ tags: [core]
 
 This webpage delivers curated resources in a focused, distraction-free space. Built for a select group of learners, it prioritizes ease of use and clear information over unnecessary technical complexity.
 
-<details markdown="1">
+<details>
 <summary>Jekyll, Type on strap theme alternatives planned!</summary>
 
 ### Quarto based!
@@ -31,7 +31,7 @@ This webpage delivers curated resources in a focused, distraction-free space. Bu
 
 ---
 
-<details markdown="1">
+<details>
 <summary>All the Pages...</summary>
 
 <ul class="fa-ul" >
