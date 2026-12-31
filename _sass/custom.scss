@@ -151,4 +151,44 @@ h1.load{
     100% { transform: translate3d(-100%,0,0); }
   }
 
+// Gemini dropdown accordian for bscphy page
+.sem-accordion {
+  margin-bottom: 0.75rem;
+}
+
+.sem-banner {
+  /* Replicates your red-to-transparent fade without fixed widths */
+  background: linear-gradient(90deg, #ff0000 0%, rgba(255, 0, 0, 0) 65%);
+
+  /* Typography matching your SVG */
+  color: #ffffff;
+  font-family: Optima, Candara, 'Noto Sans', sans-serif;
+  font-size: 1.875rem; /* Equivalent to 30px */
+  font-weight: bold;
+
+  /* Layout & Spacing */
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  list-style: none; /* Hides default arrow in some browsers */
+  display: flex;
+  align-items: center;
+}
+
+/* Hides the default disclosure triangle in Safari/Chrome */
+.sem-banner::-webkit-details-marker {
+  display: none;
+}
+
+/* Optional: Adds a subtle custom indicator that rotates when opened */
+.sem-banner::before {
+  content: '▶';
+  font-size: 0.9rem;
+  margin-right: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+.sem-accordion[open] .sem-banner::before {
+  transform: rotate(90deg);
+}
 

@@ -15,6 +15,8 @@ tags: [phy, utkal]
 
 {% assign groupnames = site.bscphys | group_by: 'group' | sort: 'name' %}
 {% for group in groupnames %}
+
+{% comment %}
 <hr>
 <div class="dropdown">
   <button class="dropbtn">{{ group.name | default: "Uncategorized" | capitalize }}</button>
@@ -24,9 +26,8 @@ tags: [phy, utkal]
     {% endfor %}
   </div>
 </div>
-
-{% comment %} 
 {% endcomment %}
+
 <details name="sem">
   <summary>
     <h3>
@@ -41,7 +42,7 @@ tags: [phy, utkal]
           </mask>
         </defs>
         <rect x="0" y="0" width="250" height="60" fill="red" mask="url(#mask-{{ forloop.index }})" />
-        <text fill="#ffffff" font-size="30" font-family="Optima" x="10" y="30">{{ group.name | capitalize }}</text>
+        <text fill="#ffffff" font-size="30" font-family="Optima" x="10" y="30">{{ group.name | default: "Uncategorized" | capitalize }}</text>
       </svg>
     </h3>
   </summary>
@@ -57,6 +58,30 @@ tags: [phy, utkal]
 </details>
 
 {% endfor %}
+
+---
+
+{% assign groupnames = site.bscphys | group_by: 'group' | sort: 'name' %}
+{% for group in groupnames %}
+
+<details name="sem" class="sem-accordion">
+  <summary class="sem-banner">
+    {{ group.name | default: "Uncategorized" | capitalize }}
+  </summary>
+  <ol class="fa-ul">
+    {% for class in group.items %}
+      <li>
+        <span class="fa-li"><i class="fa-solid fa-book"></i></span>
+        <a href="{{ class.url | relative_url }}">{{ class.title }}</a>
+        {% if class.subtitle %} - {{ class.subtitle }} {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</details>
+
+{% endfor %}
+
+---
 
 ### QUESTION BANK
 
