@@ -5,10 +5,6 @@ permalink: /about/
 feature-img: "assets/img/pexels/travel.jpeg"
 tags: [core]
 ---
-<marquee behavior="scroll" direction="left" scrollamount="3" onmouseover="this.stop()" onmouseout="this.start()">
-  The page is maintained by A. P. Jena,serving **some** of the educational needs of **some** students!
-</marquee>
-
 <div class="marquee-container">
   <span class="marquee-text">
     The page is maintained by A.P.J, serving <strong>some</strong> of the educational needs of <strong>some</strong> students!
@@ -16,8 +12,6 @@ tags: [core]
 </div>
 
 This webpage delivers curated resources in a focused, distraction-free space. Built for a select group of learners, it prioritizes ease of use and clear information over unnecessary technical complexity.
-
-This webpage is designed to deliver curated content in a controlled, streamlined, and user-friendly manner for a select audience, prioritizing simplicity and convenience over technical complexity.
 
 <details markdown="1">
 <summary>Jekyll, Type on strap theme alternatives planned!</summary>
@@ -35,7 +29,10 @@ This webpage is designed to deliver curated content in a controlled, streamlined
 
 </details>
 
-# All the Pages
+---
+
+<details markdown="1">
+<summary>All the Pages...</summary>
 
 <ul class="fa-ul" >
 {% for item in site.html_pages %}
@@ -45,11 +42,18 @@ This webpage is designed to deliver curated content in a controlled, streamlined
 {% endfor %}
 </ul>
 
+</details>
 
-# All the Posts... Available in home, though.
+---
+
+<details markdown="1">
+<summary>All the Posts... (Available in home, though.)</summary>
+
 {% for item in site.posts %}
 * [{{ item.title }}]({{ site.baseurl }}{{ item.url }})
  {% if item.author %} by {{ item.author }}{% endif %}{% endfor %}
+
+</details>
 
 ---
 
